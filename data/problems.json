@@ -1612,5 +1612,27 @@
         "slug": "greedy"
       }
     ]
+  },
+  "maximum-number-of-items-from-sale-ii": {
+    "title": "Maximum Number of Items From Sale II",
+    "difficulty": "Medium",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      }
+    ]
   }
 }
