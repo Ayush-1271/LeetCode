@@ -1634,5 +1634,19 @@
         "slug": "heap-priority-queue"
       }
     ]
+  },
+  "process-restricted-friend-requests": {
+    "title": "Process Restricted Friend Requests",
+    "difficulty": "Hard",
+    "topics": [
+      {
+        "name": "Union-Find",
+        "slug": "union-find"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      }
+    ]
   }
 }

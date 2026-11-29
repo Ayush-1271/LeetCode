@@ -6,11 +6,11 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **87** |
-| Topics attempted | **40** |
+| Unique problems solved (solutions in this repository) | **88** |
+| Topics attempted | **41** |
 | Easy | 26 |
 | Medium | 46 |
-| Hard | 15 |
+| Hard | 16 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
@@ -194,6 +194,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 ### Geometry (1)
 
 - [**Circle and Rectangle Overlapping**](https://leetcode.com/problems/circle-and-rectangle-overlapping/) — Medium · [circle-and-rectangle-overlapping.py](1501-circle-and-rectangle-overlapping/circle-and-rectangle-overlapping.py)
+
+### Graph Theory (1)
+
+- [**Process Restricted Friend Requests**](https://leetcode.com/problems/process-restricted-friend-requests/) — Hard · [process-restricted-friend-requests.py](2198-process-restricted-friend-requests/process-restricted-friend-requests.py)
 
 ### Greedy (12)
 
@@ -410,11 +414,12 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Create Grid With Exactly One Path**](https://leetcode.com/problems/create-grid-with-exactly-one-path/) — Easy · [create-grid-with-exactly-one-path.py](4342-create-grid-with-exactly-one-path/create-grid-with-exactly-one-path.py)
 - [**Minimum Value of Merged Integers**](https://leetcode.com/problems/minimum-value-of-merged-integers/) — Easy · [minimum-value-of-merged-integers.py](4448-minimum-value-of-merged-integers/minimum-value-of-merged-integers.py)
 
-### Union-Find (4)
+### Union-Find (5)
 
 - [**Longest Consecutive Sequence**](https://leetcode.com/problems/longest-consecutive-sequence/) — Medium · [longest-consecutive-sequence.py](128-longest-consecutive-sequence/longest-consecutive-sequence.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
+- [**Process Restricted Friend Requests**](https://leetcode.com/problems/process-restricted-friend-requests/) — Hard · [process-restricted-friend-requests.py](2198-process-restricted-friend-requests/process-restricted-friend-requests.py)
 - [**Count Islands With Total Value Divisible by K**](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) — Medium · [count-islands-with-total-value-divisible-by-k.py](3823-count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.py)
 
 ---
