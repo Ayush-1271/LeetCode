@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **88** |
+| Unique problems solved (solutions in this repository) | **89** |
 | Topics attempted | **41** |
 | Easy | 26 |
-| Medium | 46 |
+| Medium | 47 |
 | Hard | 16 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (60)
+### Array (61)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -39,6 +39,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Subarray Sum Equals K**](https://leetcode.com/problems/subarray-sum-equals-k/) — Medium · [subarray-sum-equals-k.py](560-subarray-sum-equals-k/subarray-sum-equals-k.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
+- [**Apply Discount Every n Orders**](https://leetcode.com/problems/apply-discount-every-n-orders/) — Medium · [apply-discount-every-n-orders.py](1459-apply-discount-every-n-orders/apply-discount-every-n-orders.py)
 - [**Product of the Last K Numbers**](https://leetcode.com/problems/product-of-the-last-k-numbers/) — Medium · [product-of-the-last-k-numbers.py](1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.py)
 - [**Find the Distance Value Between Two Arrays**](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) — Easy · [find-the-distance-value-between-two-arrays.py](1486-find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.py)
 - [**Find Two Non-overlapping Sub-arrays Each With Target Sum**](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) — Medium · [find-two-non-overlapping-sub-arrays-each-with-target-sum.py](1573-find-two-non-overlapping-sub-arrays-each-with-target-sum/find-two-non-overlapping-sub-arrays-each-with-target-sum.py)
@@ -154,8 +155,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Islands With Total Value Divisible by K**](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) — Medium · [count-islands-with-total-value-divisible-by-k.py](3823-count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.py)
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 
-### Design (1)
+### Design (2)
 
+- [**Apply Discount Every n Orders**](https://leetcode.com/problems/apply-discount-every-n-orders/) — Medium · [apply-discount-every-n-orders.py](1459-apply-discount-every-n-orders/apply-discount-every-n-orders.py)
 - [**Product of the Last K Numbers**](https://leetcode.com/problems/product-of-the-last-k-numbers/) — Medium · [product-of-the-last-k-numbers.py](1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.py)
 
 ### Divide and Conquer (4)
@@ -214,7 +216,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Cost to Acquire Required Items**](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) — Medium · [minimum-cost-to-acquire-required-items.py](4147-minimum-cost-to-acquire-required-items/minimum-cost-to-acquire-required-items.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Hash Table (14)
+### Hash Table (15)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Set Matrix Zeroes**](https://leetcode.com/problems/set-matrix-zeroes/) — Medium · [set-matrix-zeroes.py](73-set-matrix-zeroes/set-matrix-zeroes.py)
@@ -222,6 +224,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Majority Element**](https://leetcode.com/problems/majority-element/) — Easy · [majority-element.py](169-majority-element/majority-element.py)
 - [**Subarray Sum Equals K**](https://leetcode.com/problems/subarray-sum-equals-k/) — Medium · [subarray-sum-equals-k.py](560-subarray-sum-equals-k/subarray-sum-equals-k.py)
 - [**Brace Expansion II**](https://leetcode.com/problems/brace-expansion-ii/) — Hard · [brace-expansion-ii.py](1188-brace-expansion-ii/brace-expansion-ii.py)
+- [**Apply Discount Every n Orders**](https://leetcode.com/problems/apply-discount-every-n-orders/) — Medium · [apply-discount-every-n-orders.py](1459-apply-discount-every-n-orders/apply-discount-every-n-orders.py)
 - [**Find Two Non-overlapping Sub-arrays Each With Target Sum**](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) — Medium · [find-two-non-overlapping-sub-arrays-each-with-target-sum.py](1573-find-two-non-overlapping-sub-arrays-each-with-target-sum/find-two-non-overlapping-sub-arrays-each-with-target-sum.py)
 - [**Maximum Number of Non-Overlapping Substrings**](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) — Hard · [maximum-number-of-non-overlapping-substrings.py](1644-maximum-number-of-non-overlapping-substrings/maximum-number-of-non-overlapping-substrings.py)
 - [**Minimum Operations to Reduce X to Zero**](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) — Medium · [minimum-operations-to-reduce-x-to-zero.py](1776-minimum-operations-to-reduce-x-to-zero/minimum-operations-to-reduce-x-to-zero.py)
