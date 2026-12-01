@@ -6,10 +6,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **89** |
-| Topics attempted | **41** |
+| Unique problems solved (solutions in this repository) | **90** |
+| Topics attempted | **46** |
 | Easy | 26 |
-| Medium | 47 |
+| Medium | 48 |
 | Hard | 16 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
@@ -92,8 +92,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Binary Search (5)
+### Binary Search (6)
 
+- [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 - [**Find the Distance Value Between Two Arrays**](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) — Easy · [find-the-distance-value-between-two-arrays.py](1486-find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.py)
 - [**Find Two Non-overlapping Sub-arrays Each With Target Sum**](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) — Medium · [find-two-non-overlapping-sub-arrays-each-with-target-sum.py](1573-find-two-non-overlapping-sub-arrays-each-with-target-sum/find-two-non-overlapping-sub-arrays-each-with-target-sum.py)
 - [**Minimum Operations to Reduce X to Zero**](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) — Medium · [minimum-operations-to-reduce-x-to-zero.py](1776-minimum-operations-to-reduce-x-to-zero/minimum-operations-to-reduce-x-to-zero.py)
@@ -138,6 +139,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 ### Bubble Sort (1)
 
 - [**Sort Colors**](https://leetcode.com/problems/sort-colors/) — Medium · [sort-colors.py](75-sort-colors/sort-colors.py)
+
+### Combinatorics (1)
+
+- [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
 ### Counting (2)
 
@@ -193,6 +198,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Subarray With Equal Products**](https://leetcode.com/problems/maximum-subarray-with-equal-products/) — Easy · [maximum-subarray-with-equal-products.py](3702-maximum-subarray-with-equal-products/maximum-subarray-with-equal-products.py)
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
 
+### Euclidean Algorithm (1)
+
+- [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
+
 ### Geometry (1)
 
 - [**Circle and Rectangle Overlapping**](https://leetcode.com/problems/circle-and-rectangle-overlapping/) — Medium · [circle-and-rectangle-overlapping.py](1501-circle-and-rectangle-overlapping/circle-and-rectangle-overlapping.py)
@@ -200,6 +209,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 ### Graph Theory (1)
 
 - [**Process Restricted Friend Requests**](https://leetcode.com/problems/process-restricted-friend-requests/) — Hard · [process-restricted-friend-requests.py](2198-process-restricted-friend-requests/process-restricted-friend-requests.py)
+
+### Greatest Common Divisor (1)
+
+- [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
 ### Greedy (12)
 
@@ -242,12 +255,21 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Operations to Make Elements Within K Subarrays Equal**](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) — Hard · [minimum-operations-to-make-elements-within-k-subarrays-equal.py](3717-minimum-operations-to-make-elements-within-k-subarrays-equal/minimum-operations-to-make-elements-within-k-subarrays-equal.py)
 - [**Maximum Number of Items From Sale II**](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) — Medium · [maximum-number-of-items-from-sale-ii.py](3745-maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.py)
 
-### Math (18)
+### Inclusion-Exclusion Principle (1)
+
+- [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
+
+### Least Common Multiple (1)
+
+- [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
+
+### Math (19)
 
 - [**Rotate Image**](https://leetcode.com/problems/rotate-image/) — Medium · [rotate-image.py](48-rotate-image/rotate-image.py)
 - [**Rotate Array**](https://leetcode.com/problems/rotate-array/) — Medium · [rotate-array.py](189-rotate-array/rotate-array.py)
 - [**Minimum Moves to Equal Array Elements**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) — Medium · [minimum-moves-to-equal-array-elements.py](453-minimum-moves-to-equal-array-elements/minimum-moves-to-equal-array-elements.py)
 - [**Minimum Moves to Equal Array Elements II**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) — Medium · [minimum-moves-to-equal-array-elements-ii.py](462-minimum-moves-to-equal-array-elements-ii/minimum-moves-to-equal-array-elements-ii.py)
+- [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 - [**Product of the Last K Numbers**](https://leetcode.com/problems/product-of-the-last-k-numbers/) — Medium · [product-of-the-last-k-numbers.py](1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.py)
 - [**Circle and Rectangle Overlapping**](https://leetcode.com/problems/circle-and-rectangle-overlapping/) — Medium · [circle-and-rectangle-overlapping.py](1501-circle-and-rectangle-overlapping/circle-and-rectangle-overlapping.py)
 - [**Number of Sub-arrays With Odd Sum**](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) — Medium · [number-of-sub-arrays-with-odd-sum.py](1631-number-of-sub-arrays-with-odd-sum/number-of-sub-arrays-with-odd-sum.py)
@@ -287,8 +309,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 
-### Number Theory (1)
+### Number Theory (2)
 
+- [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 - [**Maximum Subarray With Equal Products**](https://leetcode.com/problems/maximum-subarray-with-equal-products/) — Easy · [maximum-subarray-with-equal-products.py](3702-maximum-subarray-with-equal-products/maximum-subarray-with-equal-products.py)
 
 ### Ordered Set (1)

@@ -1666,5 +1666,43 @@
         "slug": "design"
       }
     ]
+  },
+  "ugly-number-iii": {
+    "title": "Ugly Number III",
+    "difficulty": "Medium",
+    "topics": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Combinatorics",
+        "slug": "combinatorics"
+      },
+      {
+        "name": "Number Theory",
+        "slug": "number-theory"
+      },
+      {
+        "name": "Least Common Multiple",
+        "slug": "least-common-multiple"
+      },
+      {
+        "name": "Euclidean Algorithm",
+        "slug": "euclidean-algorithm"
+      },
+      {
+        "name": "Greatest Common Divisor",
+        "slug": "greatest-common-divisor"
+      },
+      {
+        "name": "Inclusion-Exclusion Principle",
+        "slug": "inclusion-exclusion-principle"
+      }
+    ]
   }
 }
