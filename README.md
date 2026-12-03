@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **90** |
+| Unique problems solved (solutions in this repository) | **91** |
 | Topics attempted | **46** |
 | Easy | 26 |
-| Medium | 48 |
+| Medium | 49 |
 | Hard | 16 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (61)
+### Array (62)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -37,6 +37,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Moves to Equal Array Elements II**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) — Medium · [minimum-moves-to-equal-array-elements-ii.py](462-minimum-moves-to-equal-array-elements-ii/minimum-moves-to-equal-array-elements-ii.py)
 - [**Max Consecutive Ones**](https://leetcode.com/problems/max-consecutive-ones/) — Easy · [max-consecutive-ones.py](485-max-consecutive-ones/max-consecutive-ones.py)
 - [**Subarray Sum Equals K**](https://leetcode.com/problems/subarray-sum-equals-k/) — Medium · [subarray-sum-equals-k.py](560-subarray-sum-equals-k/subarray-sum-equals-k.py)
+- [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
 - [**Apply Discount Every n Orders**](https://leetcode.com/problems/apply-discount-every-n-orders/) — Medium · [apply-discount-every-n-orders.py](1459-apply-discount-every-n-orders/apply-discount-every-n-orders.py)
@@ -128,10 +129,11 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Nesting Depth of the Parentheses**](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) — Easy · [maximum-nesting-depth-of-the-parentheses.py](1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.py)
 - [** Check if There Is a Valid Parentheses String Path**](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) — Hard · [check-if-there-is-a-valid-parentheses-string-path.py](2349-check-if-there-is-a-valid-parentheses-string-path/check-if-there-is-a-valid-parentheses-string-path.py)
 
-### Breadth-First Search (5)
+### Breadth-First Search (6)
 
 - [**Remove Invalid Parentheses**](https://leetcode.com/problems/remove-invalid-parentheses/) — Hard · [remove-invalid-parentheses.py](301-remove-invalid-parentheses/remove-invalid-parentheses.py)
 - [**Brace Expansion II**](https://leetcode.com/problems/brace-expansion-ii/) — Hard · [brace-expansion-ii.py](1188-brace-expansion-ii/brace-expansion-ii.py)
+- [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
 - [**Count Islands With Total Value Divisible by K**](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) — Medium · [count-islands-with-total-value-divisible-by-k.py](3823-count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.py)
@@ -153,8 +155,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Product of the Last K Numbers**](https://leetcode.com/problems/product-of-the-last-k-numbers/) — Medium · [product-of-the-last-k-numbers.py](1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.py)
 
-### Depth-First Search (4)
+### Depth-First Search (5)
 
+- [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
 - [**Count Islands With Total Value Divisible by K**](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) — Medium · [count-islands-with-total-value-divisible-by-k.py](3823-count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.py)
@@ -229,7 +232,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Cost to Acquire Required Items**](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) — Medium · [minimum-cost-to-acquire-required-items.py](4147-minimum-cost-to-acquire-required-items/minimum-cost-to-acquire-required-items.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Hash Table (15)
+### Hash Table (16)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Set Matrix Zeroes**](https://leetcode.com/problems/set-matrix-zeroes/) — Medium · [set-matrix-zeroes.py](73-set-matrix-zeroes/set-matrix-zeroes.py)
@@ -237,6 +240,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Majority Element**](https://leetcode.com/problems/majority-element/) — Easy · [majority-element.py](169-majority-element/majority-element.py)
 - [**Subarray Sum Equals K**](https://leetcode.com/problems/subarray-sum-equals-k/) — Medium · [subarray-sum-equals-k.py](560-subarray-sum-equals-k/subarray-sum-equals-k.py)
 - [**Brace Expansion II**](https://leetcode.com/problems/brace-expansion-ii/) — Hard · [brace-expansion-ii.py](1188-brace-expansion-ii/brace-expansion-ii.py)
+- [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Apply Discount Every n Orders**](https://leetcode.com/problems/apply-discount-every-n-orders/) — Medium · [apply-discount-every-n-orders.py](1459-apply-discount-every-n-orders/apply-discount-every-n-orders.py)
 - [**Find Two Non-overlapping Sub-arrays Each With Target Sum**](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) — Medium · [find-two-non-overlapping-sub-arrays-each-with-target-sum.py](1573-find-two-non-overlapping-sub-arrays-each-with-target-sum/find-two-non-overlapping-sub-arrays-each-with-target-sum.py)
 - [**Maximum Number of Non-Overlapping Substrings**](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) — Hard · [maximum-number-of-non-overlapping-substrings.py](1644-maximum-number-of-non-overlapping-substrings/maximum-number-of-non-overlapping-substrings.py)
@@ -363,12 +367,13 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Subarray With Equal Products**](https://leetcode.com/problems/maximum-subarray-with-equal-products/) — Easy · [maximum-subarray-with-equal-products.py](3702-maximum-subarray-with-equal-products/maximum-subarray-with-equal-products.py)
 - [**Minimum Operations to Make Elements Within K Subarrays Equal**](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) — Hard · [minimum-operations-to-make-elements-within-k-subarrays-equal.py](3717-minimum-operations-to-make-elements-within-k-subarrays-equal/minimum-operations-to-make-elements-within-k-subarrays-equal.py)
 
-### Sorting (14)
+### Sorting (15)
 
 - [**Sort Colors**](https://leetcode.com/problems/sort-colors/) — Medium · [sort-colors.py](75-sort-colors/sort-colors.py)
 - [**Majority Element**](https://leetcode.com/problems/majority-element/) — Easy · [majority-element.py](169-majority-element/majority-element.py)
 - [**Minimum Moves to Equal Array Elements II**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) — Medium · [minimum-moves-to-equal-array-elements-ii.py](462-minimum-moves-to-equal-array-elements-ii/minimum-moves-to-equal-array-elements-ii.py)
 - [**Brace Expansion II**](https://leetcode.com/problems/brace-expansion-ii/) — Hard · [brace-expansion-ii.py](1188-brace-expansion-ii/brace-expansion-ii.py)
+- [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Find the Distance Value Between Two Arrays**](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) — Easy · [find-the-distance-value-between-two-arrays.py](1486-find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.py)
 - [**Maximum Number of Non-Overlapping Substrings**](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) — Hard · [maximum-number-of-non-overlapping-substrings.py](1644-maximum-number-of-non-overlapping-substrings/maximum-number-of-non-overlapping-substrings.py)
 - [**Find Target Indices After Sorting Array**](https://leetcode.com/problems/find-target-indices-after-sorting-array/) — Easy · [find-target-indices-after-sorting-array.py](2210-find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.py)
@@ -395,7 +400,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Nesting Depth of the Parentheses**](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) — Easy · [maximum-nesting-depth-of-the-parentheses.py](1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.py)
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 
-### String (22)
+### String (23)
 
 - [**Valid Parentheses**](https://leetcode.com/problems/valid-parentheses/) — Easy · [valid-parentheses.py](20-valid-parentheses/valid-parentheses.py)
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
@@ -408,6 +413,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Brace Expansion II**](https://leetcode.com/problems/brace-expansion-ii/) — Hard · [brace-expansion-ii.py](1188-brace-expansion-ii/brace-expansion-ii.py)
 - [**Maximum Nesting Depth of Two Valid Parentheses Strings**](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/) — Medium · [maximum-nesting-depth-of-two-valid-parentheses-strings.py](1208-maximum-nesting-depth-of-two-valid-parentheses-strings/maximum-nesting-depth-of-two-valid-parentheses-strings.py)
 - [**Reverse Substrings Between Each Pair of Parentheses**](https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/) — Medium · [reverse-substrings-between-each-pair-of-parentheses.py](1298-reverse-substrings-between-each-pair-of-parentheses/reverse-substrings-between-each-pair-of-parentheses.py)
+- [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Maximum Number of Non-Overlapping Substrings**](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) — Hard · [maximum-number-of-non-overlapping-substrings.py](1644-maximum-number-of-non-overlapping-substrings/maximum-number-of-non-overlapping-substrings.py)
 - [**Minimum Insertions to Balance a Parentheses String**](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) — Medium · [minimum-insertions-to-balance-a-parentheses-string.py](1648-minimum-insertions-to-balance-a-parentheses-string/minimum-insertions-to-balance-a-parentheses-string.py)
 - [**Maximum Nesting Depth of the Parentheses**](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) — Easy · [maximum-nesting-depth-of-the-parentheses.py](1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.py)
@@ -440,9 +446,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Create Grid With Exactly One Path**](https://leetcode.com/problems/create-grid-with-exactly-one-path/) — Easy · [create-grid-with-exactly-one-path.py](4342-create-grid-with-exactly-one-path/create-grid-with-exactly-one-path.py)
 - [**Minimum Value of Merged Integers**](https://leetcode.com/problems/minimum-value-of-merged-integers/) — Easy · [minimum-value-of-merged-integers.py](4448-minimum-value-of-merged-integers/minimum-value-of-merged-integers.py)
 
-### Union-Find (5)
+### Union-Find (6)
 
 - [**Longest Consecutive Sequence**](https://leetcode.com/problems/longest-consecutive-sequence/) — Medium · [longest-consecutive-sequence.py](128-longest-consecutive-sequence/longest-consecutive-sequence.py)
+- [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
 - [**Process Restricted Friend Requests**](https://leetcode.com/problems/process-restricted-friend-requests/) — Hard · [process-restricted-friend-requests.py](2198-process-restricted-friend-requests/process-restricted-friend-requests.py)
