@@ -1738,5 +1738,19 @@
         "slug": "sorting"
       }
     ]
+  },
+  "first-matching-character-from-both-ends": {
+    "title": "First Matching Character From Both Ends",
+    "difficulty": "Easy",
+    "topics": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
   }
 }
