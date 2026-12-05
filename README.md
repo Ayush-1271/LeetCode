@@ -6,10 +6,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **92** |
+| Unique problems solved (solutions in this repository) | **93** |
 | Topics attempted | **46** |
 | Easy | 27 |
-| Medium | 49 |
+| Medium | 50 |
 | Hard | 16 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
@@ -347,7 +347,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Simulation (7)
+### Simulation (8)
 
 - [**Spiral Matrix**](https://leetcode.com/problems/spiral-matrix/) — Medium · [spiral-matrix.py](54-spiral-matrix/spiral-matrix.py)
 - [**Find Servers That Handled Most Number of Requests**](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) — Hard · [find-servers-that-handled-most-number-of-requests.py](1710-find-servers-that-handled-most-number-of-requests/find-servers-that-handled-most-number-of-requests.py)
@@ -356,6 +356,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Calculate Digit Sum of a String**](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) — Easy · [calculate-digit-sum-of-a-string.py](2361-calculate-digit-sum-of-a-string/calculate-digit-sum-of-a-string.py)
 - [**Stone Removal Game**](https://leetcode.com/problems/stone-removal-game/) — Easy · [stone-removal-game.py](3625-stone-removal-game/stone-removal-game.py)
 - [**Reverse Degree of a String**](https://leetcode.com/problems/reverse-degree-of-a-string/) — Easy · [reverse-degree-of-a-string.py](3811-reverse-degree-of-a-string/reverse-degree-of-a-string.py)
+- [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
 
 ### Sliding Window (7)
 
@@ -385,7 +386,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Stack (12)
+### Stack (13)
 
 - [**Valid Parentheses**](https://leetcode.com/problems/valid-parentheses/) — Easy · [valid-parentheses.py](20-valid-parentheses/valid-parentheses.py)
 - [**Longest Valid Parentheses**](https://leetcode.com/problems/longest-valid-parentheses/) — Hard · [longest-valid-parentheses.py](32-longest-valid-parentheses/longest-valid-parentheses.py)
@@ -399,8 +400,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Insertions to Balance a Parentheses String**](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) — Medium · [minimum-insertions-to-balance-a-parentheses-string.py](1648-minimum-insertions-to-balance-a-parentheses-string/minimum-insertions-to-balance-a-parentheses-string.py)
 - [**Maximum Nesting Depth of the Parentheses**](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) — Easy · [maximum-nesting-depth-of-the-parentheses.py](1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.py)
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
+- [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
 
-### String (24)
+### String (25)
 
 - [**Valid Parentheses**](https://leetcode.com/problems/valid-parentheses/) — Easy · [valid-parentheses.py](20-valid-parentheses/valid-parentheses.py)
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
@@ -423,6 +425,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Days Spent Together**](https://leetcode.com/problems/count-days-spent-together/) — Easy · [count-days-spent-together.py](2496-count-days-spent-together/count-days-spent-together.py)
 - [**Minimum Number of Changes to Make Binary String Beautiful**](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) — Medium · [minimum-number-of-changes-to-make-binary-string-beautiful.py](3174-minimum-number-of-changes-to-make-binary-string-beautiful/minimum-number-of-changes-to-make-binary-string-beautiful.py)
 - [**Reverse Degree of a String**](https://leetcode.com/problems/reverse-degree-of-a-string/) — Easy · [reverse-degree-of-a-string.py](3811-reverse-degree-of-a-string/reverse-degree-of-a-string.py)
+- [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort a String**](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) — Medium · [minimum-operations-to-sort-a-string.py](4220-minimum-operations-to-sort-a-string/minimum-operations-to-sort-a-string.py)
 - [**First Matching Character From Both Ends**](https://leetcode.com/problems/first-matching-character-from-both-ends/) — Easy · [first-matching-character-from-both-ends.py](4264-first-matching-character-from-both-ends/first-matching-character-from-both-ends.py)
