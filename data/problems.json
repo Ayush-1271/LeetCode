@@ -1770,5 +1770,35 @@
         "slug": "simulation"
       }
     ]
+  },
+  "valid-arrangement-of-pairs": {
+    "title": "Valid Arrangement of Pairs",
+    "difficulty": "Hard",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      },
+      {
+        "name": "Eulerian Circuit",
+        "slug": "eulerian-circuit"
+      },
+      {
+        "name": "Eulerian Path",
+        "slug": "eulerian-path"
+      },
+      {
+        "name": "Semi-Eulerian Graph",
+        "slug": "semi-eulerian-graph"
+      }
+    ]
   }
 }

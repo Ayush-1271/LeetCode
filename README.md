@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **93** |
-| Topics attempted | **46** |
+| Unique problems solved (solutions in this repository) | **94** |
+| Topics attempted | **49** |
 | Easy | 27 |
 | Medium | 50 |
-| Hard | 16 |
+| Hard | 17 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (62)
+### Array (63)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -50,6 +50,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Check if Array Is Sorted and Rotated**](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) — Easy · [check-if-array-is-sorted-and-rotated.py](1878-check-if-array-is-sorted-and-rotated/check-if-array-is-sorted-and-rotated.py)
 - [**Evaluate the Bracket Pairs of a String**](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) — Medium · [evaluate-the-bracket-pairs-of-a-string.py](1934-evaluate-the-bracket-pairs-of-a-string/evaluate-the-bracket-pairs-of-a-string.py)
 - [**Process Tasks Using Servers**](https://leetcode.com/problems/process-tasks-using-servers/) — Medium · [process-tasks-using-servers.py](2012-process-tasks-using-servers/process-tasks-using-servers.py)
+- [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
 - [**Find Target Indices After Sorting Array**](https://leetcode.com/problems/find-target-indices-after-sorting-array/) — Easy · [find-target-indices-after-sorting-array.py](2210-find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.py)
 - [**Partition Array According to Given Pivot**](https://leetcode.com/problems/partition-array-according-to-given-pivot/) — Medium · [partition-array-according-to-given-pivot.py](2265-partition-array-according-to-given-pivot/partition-array-according-to-given-pivot.py)
 - [**Rearrange Array Elements by Sign**](https://leetcode.com/problems/rearrange-array-elements-by-sign/) — Medium · [rearrange-array-elements-by-sign.py](2271-rearrange-array-elements-by-sign/rearrange-array-elements-by-sign.py)
@@ -155,11 +156,12 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Product of the Last K Numbers**](https://leetcode.com/problems/product-of-the-last-k-numbers/) — Medium · [product-of-the-last-k-numbers.py](1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.py)
 
-### Depth-First Search (5)
+### Depth-First Search (6)
 
 - [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
+- [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
 - [**Count Islands With Total Value Divisible by K**](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) — Medium · [count-islands-with-total-value-divisible-by-k.py](3823-count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.py)
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 
@@ -205,13 +207,22 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
+### Eulerian Circuit (1)
+
+- [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
+
+### Eulerian Path (1)
+
+- [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
+
 ### Geometry (1)
 
 - [**Circle and Rectangle Overlapping**](https://leetcode.com/problems/circle-and-rectangle-overlapping/) — Medium · [circle-and-rectangle-overlapping.py](1501-circle-and-rectangle-overlapping/circle-and-rectangle-overlapping.py)
 
-### Graph Theory (1)
+### Graph Theory (2)
 
 - [**Process Restricted Friend Requests**](https://leetcode.com/problems/process-restricted-friend-requests/) — Hard · [process-restricted-friend-requests.py](2198-process-restricted-friend-requests/process-restricted-friend-requests.py)
+- [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
 
 ### Greatest Common Divisor (1)
 
@@ -346,6 +357,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Find X Value of Array II**](https://leetcode.com/problems/find-x-value-of-array-ii/) — Hard · [find-x-value-of-array-ii.py](3840-find-x-value-of-array-ii/find-x-value-of-array-ii.py)
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
+
+### Semi-Eulerian Graph (1)
+
+- [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
 
 ### Simulation (8)
 
