@@ -1800,5 +1800,23 @@
         "slug": "semi-eulerian-graph"
       }
     ]
+  },
+  "minimum-number-of-food-buckets-to-feed-the-hamsters": {
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "difficulty": "Medium",
+    "topics": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
   }
 }

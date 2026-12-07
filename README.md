@@ -6,10 +6,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **94** |
+| Unique problems solved (solutions in this repository) | **95** |
 | Topics attempted | **49** |
 | Easy | 27 |
-| Medium | 50 |
+| Medium | 51 |
 | Hard | 17 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
@@ -177,7 +177,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Dynamic Programming (17)
+### Dynamic Programming (18)
 
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
 - [**Longest Valid Parentheses**](https://leetcode.com/problems/longest-valid-parentheses/) — Hard · [longest-valid-parentheses.py](32-longest-valid-parentheses/longest-valid-parentheses.py)
@@ -187,6 +187,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Valid Parenthesis String**](https://leetcode.com/problems/valid-parenthesis-string/) — Medium · [valid-parenthesis-string.py](678-valid-parenthesis-string/valid-parenthesis-string.py)
 - [**Find Two Non-overlapping Sub-arrays Each With Target Sum**](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) — Medium · [find-two-non-overlapping-sub-arrays-each-with-target-sum.py](1573-find-two-non-overlapping-sub-arrays-each-with-target-sum/find-two-non-overlapping-sub-arrays-each-with-target-sum.py)
 - [**Number of Sub-arrays With Odd Sum**](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) — Medium · [number-of-sub-arrays-with-odd-sum.py](1631-number-of-sub-arrays-with-odd-sum/number-of-sub-arrays-with-odd-sum.py)
+- [**Minimum Number of Food Buckets to Feed the Hamsters**](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) — Medium · [minimum-number-of-food-buckets-to-feed-the-hamsters.py](2191-minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.py)
 - [** Check if There Is a Valid Parentheses String Path**](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) — Hard · [check-if-there-is-a-valid-parentheses-string-path.py](2349-check-if-there-is-a-valid-parentheses-string-path/check-if-there-is-a-valid-parentheses-string-path.py)
 - [**Maximize Consecutive Elements in an Array After Modification**](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) — Hard · [maximize-consecutive-elements-in-an-array-after-modification.py](3298-maximize-consecutive-elements-in-an-array-after-modification/maximize-consecutive-elements-in-an-array-after-modification.py)
 - [**Minimum Operations to Make Elements Within K Subarrays Equal**](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) — Hard · [minimum-operations-to-make-elements-within-k-subarrays-equal.py](3717-minimum-operations-to-make-elements-within-k-subarrays-equal/minimum-operations-to-make-elements-within-k-subarrays-equal.py)
@@ -228,12 +229,13 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
-### Greedy (12)
+### Greedy (13)
 
 - [**Valid Parenthesis String**](https://leetcode.com/problems/valid-parenthesis-string/) — Medium · [valid-parenthesis-string.py](678-valid-parenthesis-string/valid-parenthesis-string.py)
 - [**Minimum Add to Make Parentheses Valid**](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) — Medium · [minimum-add-to-make-parentheses-valid.py](957-minimum-add-to-make-parentheses-valid/minimum-add-to-make-parentheses-valid.py)
 - [**Maximum Number of Non-Overlapping Substrings**](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) — Hard · [maximum-number-of-non-overlapping-substrings.py](1644-maximum-number-of-non-overlapping-substrings/maximum-number-of-non-overlapping-substrings.py)
 - [**Minimum Insertions to Balance a Parentheses String**](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) — Medium · [minimum-insertions-to-balance-a-parentheses-string.py](1648-minimum-insertions-to-balance-a-parentheses-string/minimum-insertions-to-balance-a-parentheses-string.py)
+- [**Minimum Number of Food Buckets to Feed the Hamsters**](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) — Medium · [minimum-number-of-food-buckets-to-feed-the-hamsters.py](2191-minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.py)
 - [**Minimum Sum of Squared Difference**](https://leetcode.com/problems/minimum-sum-of-squared-difference/) — Medium · [minimum-sum-of-squared-difference.py](2418-minimum-sum-of-squared-difference/minimum-sum-of-squared-difference.py)
 - [**Minimum Score by Changing Two Elements**](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) — Medium · [minimum-score-by-changing-two-elements.py](2706-minimum-score-by-changing-two-elements/minimum-score-by-changing-two-elements.py)
 - [**Apply Operations on Array to Maximize Sum of Squares**](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) — Hard · [apply-operations-on-array-to-maximize-sum-of-squares.py](3153-apply-operations-on-array-to-maximize-sum-of-squares/apply-operations-on-array-to-maximize-sum-of-squares.py)
@@ -417,7 +419,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 - [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
 
-### String (25)
+### String (26)
 
 - [**Valid Parentheses**](https://leetcode.com/problems/valid-parentheses/) — Easy · [valid-parentheses.py](20-valid-parentheses/valid-parentheses.py)
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
@@ -435,6 +437,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Insertions to Balance a Parentheses String**](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) — Medium · [minimum-insertions-to-balance-a-parentheses-string.py](1648-minimum-insertions-to-balance-a-parentheses-string/minimum-insertions-to-balance-a-parentheses-string.py)
 - [**Maximum Nesting Depth of the Parentheses**](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) — Easy · [maximum-nesting-depth-of-the-parentheses.py](1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.py)
 - [**Evaluate the Bracket Pairs of a String**](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) — Medium · [evaluate-the-bracket-pairs-of-a-string.py](1934-evaluate-the-bracket-pairs-of-a-string/evaluate-the-bracket-pairs-of-a-string.py)
+- [**Minimum Number of Food Buckets to Feed the Hamsters**](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) — Medium · [minimum-number-of-food-buckets-to-feed-the-hamsters.py](2191-minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.py)
 - [**Check if All A's Appears Before All B's**](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) — Easy · [check-if-all-as-appears-before-all-bs.py](2243-check-if-all-as-appears-before-all-bs/check-if-all-as-appears-before-all-bs.py)
 - [**Calculate Digit Sum of a String**](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) — Easy · [calculate-digit-sum-of-a-string.py](2361-calculate-digit-sum-of-a-string/calculate-digit-sum-of-a-string.py)
 - [**Count Days Spent Together**](https://leetcode.com/problems/count-days-spent-together/) — Easy · [count-days-spent-together.py](2496-count-days-spent-together/count-days-spent-together.py)
