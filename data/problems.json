@@ -1818,5 +1818,19 @@
         "slug": "greedy"
       }
     ]
+  },
+  "minimum-average-difference": {
+    "title": "Minimum Average Difference",
+    "difficulty": "Medium",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
   }
 }

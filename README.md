@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **95** |
+| Unique problems solved (solutions in this repository) | **96** |
 | Topics attempted | **49** |
 | Easy | 27 |
-| Medium | 51 |
+| Medium | 52 |
 | Hard | 17 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (63)
+### Array (64)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -54,6 +54,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Find Target Indices After Sorting Array**](https://leetcode.com/problems/find-target-indices-after-sorting-array/) — Easy · [find-target-indices-after-sorting-array.py](2210-find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.py)
 - [**Partition Array According to Given Pivot**](https://leetcode.com/problems/partition-array-according-to-given-pivot/) — Medium · [partition-array-according-to-given-pivot.py](2265-partition-array-according-to-given-pivot/partition-array-according-to-given-pivot.py)
 - [**Rearrange Array Elements by Sign**](https://leetcode.com/problems/rearrange-array-elements-by-sign/) — Medium · [rearrange-array-elements-by-sign.py](2271-rearrange-array-elements-by-sign/rearrange-array-elements-by-sign.py)
+- [**Minimum Average Difference**](https://leetcode.com/problems/minimum-average-difference/) — Medium · [minimum-average-difference.py](2342-minimum-average-difference/minimum-average-difference.py)
 - [** Check if There Is a Valid Parentheses String Path**](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) — Hard · [check-if-there-is-a-valid-parentheses-string-path.py](2349-check-if-there-is-a-valid-parentheses-string-path/check-if-there-is-a-valid-parentheses-string-path.py)
 - [**Minimum Sum of Squared Difference**](https://leetcode.com/problems/minimum-sum-of-squared-difference/) — Medium · [minimum-sum-of-squared-difference.py](2418-minimum-sum-of-squared-difference/minimum-sum-of-squared-difference.py)
 - [**Minimum Score by Changing Two Elements**](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) — Medium · [minimum-score-by-changing-two-elements.py](2706-minimum-score-by-changing-two-elements/minimum-score-by-changing-two-elements.py)
@@ -335,12 +336,13 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Find Servers That Handled Most Number of Requests**](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) — Hard · [find-servers-that-handled-most-number-of-requests.py](1710-find-servers-that-handled-most-number-of-requests/find-servers-that-handled-most-number-of-requests.py)
 
-### Prefix Sum (6)
+### Prefix Sum (7)
 
 - [**Subarray Sum Equals K**](https://leetcode.com/problems/subarray-sum-equals-k/) — Medium · [subarray-sum-equals-k.py](560-subarray-sum-equals-k/subarray-sum-equals-k.py)
 - [**Product of the Last K Numbers**](https://leetcode.com/problems/product-of-the-last-k-numbers/) — Medium · [product-of-the-last-k-numbers.py](1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.py)
 - [**Number of Sub-arrays With Odd Sum**](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) — Medium · [number-of-sub-arrays-with-odd-sum.py](1631-number-of-sub-arrays-with-odd-sum/number-of-sub-arrays-with-odd-sum.py)
 - [**Minimum Operations to Reduce X to Zero**](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) — Medium · [minimum-operations-to-reduce-x-to-zero.py](1776-minimum-operations-to-reduce-x-to-zero/minimum-operations-to-reduce-x-to-zero.py)
+- [**Minimum Average Difference**](https://leetcode.com/problems/minimum-average-difference/) — Medium · [minimum-average-difference.py](2342-minimum-average-difference/minimum-average-difference.py)
 - [**Minimum Positive Sum Subarray **](https://leetcode.com/problems/minimum-positive-sum-subarray/) — Easy · [minimum-positive-sum-subarray.py](3644-minimum-positive-sum-subarray/minimum-positive-sum-subarray.py)
 - [**Number of ZigZag Arrays I**](https://leetcode.com/problems/number-of-zigzag-arrays-i/) — Hard · [number-of-zigzag-arrays-i.py](3962-number-of-zigzag-arrays-i/number-of-zigzag-arrays-i.py)
 
