@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **97** |
+| Unique problems solved (solutions in this repository) | **98** |
 | Topics attempted | **49** |
 | Easy | 27 |
-| Medium | 53 |
+| Medium | 54 |
 | Hard | 17 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (65)
+### Array (66)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -77,6 +77,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Twisted Mirror Path Count**](https://leetcode.com/problems/twisted-mirror-path-count/) — Medium · [twisted-mirror-path-count.py](3938-twisted-mirror-path-count/twisted-mirror-path-count.py)
 - [**Maximum K to Sort a Permutation**](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) — Medium · [maximum-k-to-sort-a-permutation.py](3950-maximum-k-to-sort-a-permutation/maximum-k-to-sort-a-permutation.py)
 - [**Climbing Stairs II**](https://leetcode.com/problems/climbing-stairs-ii/) — Medium · [climbing-stairs-ii.py](4041-climbing-stairs-ii/climbing-stairs-ii.py)
+- [**Maximum Product of Three Elements After One Replacement**](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) — Medium · [maximum-product-of-three-elements-after-one-replacement.py](4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.py)
 - [**Minimum Moves to Equal Array Elements III**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) — Easy · [minimum-moves-to-equal-array-elements-iii.py](4116-minimum-moves-to-equal-array-elements-iii/minimum-moves-to-equal-array-elements-iii.py)
 - [**Minimum Operations to Sort a Permutation**](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) — Medium · [minimum-operations-to-sort-a-permutation.py](4184-minimum-operations-to-sort-a-permutation/minimum-operations-to-sort-a-permutation.py)
 - [**Minimum XOR Path in a Grid**](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) — Medium · [minimum-xor-path-in-a-grid.py](4205-minimum-xor-path-in-a-grid/minimum-xor-path-in-a-grid.py)
@@ -231,7 +232,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
-### Greedy (13)
+### Greedy (14)
 
 - [**Valid Parenthesis String**](https://leetcode.com/problems/valid-parenthesis-string/) — Medium · [valid-parenthesis-string.py](678-valid-parenthesis-string/valid-parenthesis-string.py)
 - [**Minimum Add to Make Parentheses Valid**](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) — Medium · [minimum-add-to-make-parentheses-valid.py](957-minimum-add-to-make-parentheses-valid/minimum-add-to-make-parentheses-valid.py)
@@ -244,6 +245,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Number of Items From Sale I**](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) — Medium · [maximum-number-of-items-from-sale-i.py](3742-maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.py)
 - [**Maximum Number of Items From Sale II**](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) — Medium · [maximum-number-of-items-from-sale-ii.py](3745-maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.py)
 - [**Maximize Sum of Squares of Digits**](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) — Medium · [maximize-sum-of-squares-of-digits.py](4084-maximize-sum-of-squares-of-digits/maximize-sum-of-squares-of-digits.py)
+- [**Maximum Product of Three Elements After One Replacement**](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) — Medium · [maximum-product-of-three-elements-after-one-replacement.py](4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.py)
 - [**Minimum Cost to Acquire Required Items**](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) — Medium · [minimum-cost-to-acquire-required-items.py](4147-minimum-cost-to-acquire-required-items/minimum-cost-to-acquire-required-items.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
@@ -283,7 +285,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
-### Math (19)
+### Math (20)
 
 - [**Rotate Image**](https://leetcode.com/problems/rotate-image/) — Medium · [rotate-image.py](48-rotate-image/rotate-image.py)
 - [**Rotate Array**](https://leetcode.com/problems/rotate-array/) — Medium · [rotate-array.py](189-rotate-array/rotate-array.py)
@@ -301,6 +303,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Find X Value of Array II**](https://leetcode.com/problems/find-x-value-of-array-ii/) — Hard · [find-x-value-of-array-ii.py](3840-find-x-value-of-array-ii/find-x-value-of-array-ii.py)
 - [**Smallest Index With Digit Sum Equal to Index**](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) — Easy · [smallest-index-with-digit-sum-equal-to-index.py](3869-smallest-index-with-digit-sum-equal-to-index/smallest-index-with-digit-sum-equal-to-index.py)
 - [**Maximize Sum of Squares of Digits**](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) — Medium · [maximize-sum-of-squares-of-digits.py](4084-maximize-sum-of-squares-of-digits/maximize-sum-of-squares-of-digits.py)
+- [**Maximum Product of Three Elements After One Replacement**](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) — Medium · [maximum-product-of-three-elements-after-one-replacement.py](4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.py)
 - [**Minimum Moves to Equal Array Elements III**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) — Easy · [minimum-moves-to-equal-array-elements-iii.py](4116-minimum-moves-to-equal-array-elements-iii/minimum-moves-to-equal-array-elements-iii.py)
 - [**Minimum Cost to Acquire Required Items**](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) — Medium · [minimum-cost-to-acquire-required-items.py](4147-minimum-cost-to-acquire-required-items/minimum-cost-to-acquire-required-items.py)
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
@@ -390,7 +393,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Subarray With Equal Products**](https://leetcode.com/problems/maximum-subarray-with-equal-products/) — Easy · [maximum-subarray-with-equal-products.py](3702-maximum-subarray-with-equal-products/maximum-subarray-with-equal-products.py)
 - [**Minimum Operations to Make Elements Within K Subarrays Equal**](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) — Hard · [minimum-operations-to-make-elements-within-k-subarrays-equal.py](3717-minimum-operations-to-make-elements-within-k-subarrays-equal/minimum-operations-to-make-elements-within-k-subarrays-equal.py)
 
-### Sorting (15)
+### Sorting (16)
 
 - [**Sort Colors**](https://leetcode.com/problems/sort-colors/) — Medium · [sort-colors.py](75-sort-colors/sort-colors.py)
 - [**Majority Element**](https://leetcode.com/problems/majority-element/) — Easy · [majority-element.py](169-majority-element/majority-element.py)
@@ -405,6 +408,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Zero Request Servers**](https://leetcode.com/problems/count-zero-request-servers/) — Medium · [count-zero-request-servers.py](2833-count-zero-request-servers/count-zero-request-servers.py)
 - [**Maximize Consecutive Elements in an Array After Modification**](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) — Hard · [maximize-consecutive-elements-in-an-array-after-modification.py](3298-maximize-consecutive-elements-in-an-array-after-modification/maximize-consecutive-elements-in-an-array-after-modification.py)
 - [**Maximum Number of Items From Sale II**](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) — Medium · [maximum-number-of-items-from-sale-ii.py](3745-maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.py)
+- [**Maximum Product of Three Elements After One Replacement**](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) — Medium · [maximum-product-of-three-elements-after-one-replacement.py](4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.py)
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
