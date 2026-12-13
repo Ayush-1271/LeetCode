@@ -1872,5 +1872,15 @@
         "slug": "sorting"
       }
     ]
+  },
+  "replace-all-digits-with-characters": {
+    "title": "Replace All Digits with Characters",
+    "difficulty": "Easy",
+    "topics": [
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
   }
 }
