@@ -1882,5 +1882,23 @@
         "slug": "string"
       }
     ]
+  },
+  "count-fertile-pyramids-in-a-land": {
+    "title": "Count Fertile Pyramids in a Land",
+    "difficulty": "Hard",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
   }
 }
