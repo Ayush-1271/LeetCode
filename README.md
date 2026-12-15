@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **100** |
+| Unique problems solved (solutions in this repository) | **101** |
 | Topics attempted | **49** |
 | Easy | 28 |
-| Medium | 54 |
+| Medium | 55 |
 | Hard | 18 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (67)
+### Array (68)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -50,6 +50,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Check if Array Is Sorted and Rotated**](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) — Easy · [check-if-array-is-sorted-and-rotated.py](1878-check-if-array-is-sorted-and-rotated/check-if-array-is-sorted-and-rotated.py)
 - [**Evaluate the Bracket Pairs of a String**](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) — Medium · [evaluate-the-bracket-pairs-of-a-string.py](1934-evaluate-the-bracket-pairs-of-a-string/evaluate-the-bracket-pairs-of-a-string.py)
 - [**Process Tasks Using Servers**](https://leetcode.com/problems/process-tasks-using-servers/) — Medium · [process-tasks-using-servers.py](2012-process-tasks-using-servers/process-tasks-using-servers.py)
+- [**Find All Groups of Farmland**](https://leetcode.com/problems/find-all-groups-of-farmland/) — Medium · [find-all-groups-of-farmland.py](2103-find-all-groups-of-farmland/find-all-groups-of-farmland.py)
 - [**Count Fertile Pyramids in a Land**](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) — Hard · [count-fertile-pyramids-in-a-land.py](2193-count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.py)
 - [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
 - [**Find Target Indices After Sorting Array**](https://leetcode.com/problems/find-target-indices-after-sorting-array/) — Easy · [find-target-indices-after-sorting-array.py](2210-find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.py)
@@ -134,13 +135,14 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Nesting Depth of the Parentheses**](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) — Easy · [maximum-nesting-depth-of-the-parentheses.py](1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.py)
 - [** Check if There Is a Valid Parentheses String Path**](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) — Hard · [check-if-there-is-a-valid-parentheses-string-path.py](2349-check-if-there-is-a-valid-parentheses-string-path/check-if-there-is-a-valid-parentheses-string-path.py)
 
-### Breadth-First Search (6)
+### Breadth-First Search (7)
 
 - [**Remove Invalid Parentheses**](https://leetcode.com/problems/remove-invalid-parentheses/) — Hard · [remove-invalid-parentheses.py](301-remove-invalid-parentheses/remove-invalid-parentheses.py)
 - [**Brace Expansion II**](https://leetcode.com/problems/brace-expansion-ii/) — Hard · [brace-expansion-ii.py](1188-brace-expansion-ii/brace-expansion-ii.py)
 - [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
+- [**Find All Groups of Farmland**](https://leetcode.com/problems/find-all-groups-of-farmland/) — Medium · [find-all-groups-of-farmland.py](2103-find-all-groups-of-farmland/find-all-groups-of-farmland.py)
 - [**Count Islands With Total Value Divisible by K**](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) — Medium · [count-islands-with-total-value-divisible-by-k.py](3823-count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.py)
 
 ### Bubble Sort (1)
@@ -160,11 +162,12 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Product of the Last K Numbers**](https://leetcode.com/problems/product-of-the-last-k-numbers/) — Medium · [product-of-the-last-k-numbers.py](1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.py)
 
-### Depth-First Search (6)
+### Depth-First Search (7)
 
 - [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
+- [**Find All Groups of Farmland**](https://leetcode.com/problems/find-all-groups-of-farmland/) — Medium · [find-all-groups-of-farmland.py](2103-find-all-groups-of-farmland/find-all-groups-of-farmland.py)
 - [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
 - [**Count Islands With Total Value Divisible by K**](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) — Medium · [count-islands-with-total-value-divisible-by-k.py](3823-count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.py)
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
@@ -310,13 +313,14 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Cost to Acquire Required Items**](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) — Medium · [minimum-cost-to-acquire-required-items.py](4147-minimum-cost-to-acquire-required-items/minimum-cost-to-acquire-required-items.py)
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
 
-### Matrix (10)
+### Matrix (11)
 
 - [**Rotate Image**](https://leetcode.com/problems/rotate-image/) — Medium · [rotate-image.py](48-rotate-image/rotate-image.py)
 - [**Spiral Matrix**](https://leetcode.com/problems/spiral-matrix/) — Medium · [spiral-matrix.py](54-spiral-matrix/spiral-matrix.py)
 - [**Set Matrix Zeroes**](https://leetcode.com/problems/set-matrix-zeroes/) — Medium · [set-matrix-zeroes.py](73-set-matrix-zeroes/set-matrix-zeroes.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
+- [**Find All Groups of Farmland**](https://leetcode.com/problems/find-all-groups-of-farmland/) — Medium · [find-all-groups-of-farmland.py](2103-find-all-groups-of-farmland/find-all-groups-of-farmland.py)
 - [**Count Fertile Pyramids in a Land**](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) — Hard · [count-fertile-pyramids-in-a-land.py](2193-count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.py)
 - [** Check if There Is a Valid Parentheses String Path**](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) — Hard · [check-if-there-is-a-valid-parentheses-string-path.py](2349-check-if-there-is-a-valid-parentheses-string-path/check-if-there-is-a-valid-parentheses-string-path.py)
 - [**Count Islands With Total Value Divisible by K**](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) — Medium · [count-islands-with-total-value-divisible-by-k.py](3823-count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.py)

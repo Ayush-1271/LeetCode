@@ -1900,5 +1900,27 @@
         "slug": "matrix"
       }
     ]
+  },
+  "find-all-groups-of-farmland": {
+    "title": "Find All Groups of Farmland",
+    "difficulty": "Medium",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
   }
 }
