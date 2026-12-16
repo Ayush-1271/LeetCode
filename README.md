@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **101** |
+| Unique problems solved (solutions in this repository) | **102** |
 | Topics attempted | **49** |
 | Easy | 28 |
-| Medium | 55 |
+| Medium | 56 |
 | Hard | 18 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (68)
+### Array (69)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -79,6 +79,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Twisted Mirror Path Count**](https://leetcode.com/problems/twisted-mirror-path-count/) — Medium · [twisted-mirror-path-count.py](3938-twisted-mirror-path-count/twisted-mirror-path-count.py)
 - [**Maximum K to Sort a Permutation**](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) — Medium · [maximum-k-to-sort-a-permutation.py](3950-maximum-k-to-sort-a-permutation/maximum-k-to-sort-a-permutation.py)
 - [**Climbing Stairs II**](https://leetcode.com/problems/climbing-stairs-ii/) — Medium · [climbing-stairs-ii.py](4041-climbing-stairs-ii/climbing-stairs-ii.py)
+- [**Longest Non-Decreasing Subarray After Replacing at Most One Element**](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) — Medium · [longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.py)
 - [**Maximum Product of Three Elements After One Replacement**](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) — Medium · [maximum-product-of-three-elements-after-one-replacement.py](4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.py)
 - [**Minimum Moves to Equal Array Elements III**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) — Easy · [minimum-moves-to-equal-array-elements-iii.py](4116-minimum-moves-to-equal-array-elements-iii/minimum-moves-to-equal-array-elements-iii.py)
 - [**Minimum Operations to Sort a Permutation**](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) — Medium · [minimum-operations-to-sort-a-permutation.py](4184-minimum-operations-to-sort-a-permutation/minimum-operations-to-sort-a-permutation.py)
@@ -184,7 +185,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Dynamic Programming (19)
+### Dynamic Programming (20)
 
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
 - [**Longest Valid Parentheses**](https://leetcode.com/problems/longest-valid-parentheses/) — Hard · [longest-valid-parentheses.py](32-longest-valid-parentheses/longest-valid-parentheses.py)
@@ -204,6 +205,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Twisted Mirror Path Count**](https://leetcode.com/problems/twisted-mirror-path-count/) — Medium · [twisted-mirror-path-count.py](3938-twisted-mirror-path-count/twisted-mirror-path-count.py)
 - [**Number of ZigZag Arrays I**](https://leetcode.com/problems/number-of-zigzag-arrays-i/) — Hard · [number-of-zigzag-arrays-i.py](3962-number-of-zigzag-arrays-i/number-of-zigzag-arrays-i.py)
 - [**Climbing Stairs II**](https://leetcode.com/problems/climbing-stairs-ii/) — Medium · [climbing-stairs-ii.py](4041-climbing-stairs-ii/climbing-stairs-ii.py)
+- [**Longest Non-Decreasing Subarray After Replacing at Most One Element**](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) — Medium · [longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.py)
 - [**Minimum XOR Path in a Grid**](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) — Medium · [minimum-xor-path-in-a-grid.py](4205-minimum-xor-path-in-a-grid/minimum-xor-path-in-a-grid.py)
 
 ### Enumeration (3)
