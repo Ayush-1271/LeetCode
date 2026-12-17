@@ -1936,5 +1936,19 @@
         "slug": "dynamic-programming"
       }
     ]
+  },
+  "longest-arithmetic-sequence-after-changing-at-most-one-element": {
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "difficulty": "Medium",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Enumeration",
+        "slug": "enumeration"
+      }
+    ]
   }
 }

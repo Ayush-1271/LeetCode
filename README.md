@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **102** |
+| Unique problems solved (solutions in this repository) | **103** |
 | Topics attempted | **49** |
 | Easy | 28 |
-| Medium | 56 |
+| Medium | 57 |
 | Hard | 18 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (69)
+### Array (70)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -85,6 +85,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Operations to Sort a Permutation**](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) — Medium · [minimum-operations-to-sort-a-permutation.py](4184-minimum-operations-to-sort-a-permutation/minimum-operations-to-sort-a-permutation.py)
 - [**Minimum XOR Path in a Grid**](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) — Medium · [minimum-xor-path-in-a-grid.py](4205-minimum-xor-path-in-a-grid/minimum-xor-path-in-a-grid.py)
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
+- [**Longest Arithmetic Sequence After Changing At Most One Element**](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) — Medium · [longest-arithmetic-sequence-after-changing-at-most-one-element.py](4230-longest-arithmetic-sequence-after-changing-at-most-one-element/longest-arithmetic-sequence-after-changing-at-most-one-element.py)
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
@@ -208,10 +209,11 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Longest Non-Decreasing Subarray After Replacing at Most One Element**](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) — Medium · [longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.py)
 - [**Minimum XOR Path in a Grid**](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) — Medium · [minimum-xor-path-in-a-grid.py](4205-minimum-xor-path-in-a-grid/minimum-xor-path-in-a-grid.py)
 
-### Enumeration (3)
+### Enumeration (4)
 
 - [**Sum of Squares of Special Elements **](https://leetcode.com/problems/sum-of-squares-of-special-elements/) — Easy · [sum-of-squares-of-special-elements.py](2844-sum-of-squares-of-special-elements/sum-of-squares-of-special-elements.py)
 - [**Maximum Subarray With Equal Products**](https://leetcode.com/problems/maximum-subarray-with-equal-products/) — Easy · [maximum-subarray-with-equal-products.py](3702-maximum-subarray-with-equal-products/maximum-subarray-with-equal-products.py)
+- [**Longest Arithmetic Sequence After Changing At Most One Element**](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) — Medium · [longest-arithmetic-sequence-after-changing-at-most-one-element.py](4230-longest-arithmetic-sequence-after-changing-at-most-one-element/longest-arithmetic-sequence-after-changing-at-most-one-element.py)
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
 
 ### Euclidean Algorithm (1)
