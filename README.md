@@ -6,9 +6,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **103** |
+| Unique problems solved (solutions in this repository) | **104** |
 | Topics attempted | **49** |
-| Easy | 28 |
+| Easy | 29 |
 | Medium | 57 |
 | Hard | 18 |
 
@@ -16,7 +16,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 ## Solutions by Topic
 
-### Array (70)
+### Array (71)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -50,6 +50,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Check if Array Is Sorted and Rotated**](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) — Easy · [check-if-array-is-sorted-and-rotated.py](1878-check-if-array-is-sorted-and-rotated/check-if-array-is-sorted-and-rotated.py)
 - [**Evaluate the Bracket Pairs of a String**](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) — Medium · [evaluate-the-bracket-pairs-of-a-string.py](1934-evaluate-the-bracket-pairs-of-a-string/evaluate-the-bracket-pairs-of-a-string.py)
 - [**Process Tasks Using Servers**](https://leetcode.com/problems/process-tasks-using-servers/) — Medium · [process-tasks-using-servers.py](2012-process-tasks-using-servers/process-tasks-using-servers.py)
+- [**Check If String Is a Prefix of Array**](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) — Easy · [check-if-string-is-a-prefix-of-array.py](2093-check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.py)
 - [**Find All Groups of Farmland**](https://leetcode.com/problems/find-all-groups-of-farmland/) — Medium · [find-all-groups-of-farmland.py](2103-find-all-groups-of-farmland/find-all-groups-of-farmland.py)
 - [**Count Fertile Pyramids in a Land**](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) — Hard · [count-fertile-pyramids-in-a-land.py](2193-count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.py)
 - [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
@@ -439,7 +440,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 - [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
 
-### String (27)
+### String (28)
 
 - [**Valid Parentheses**](https://leetcode.com/problems/valid-parentheses/) — Easy · [valid-parentheses.py](20-valid-parentheses/valid-parentheses.py)
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
@@ -458,6 +459,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Nesting Depth of the Parentheses**](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) — Easy · [maximum-nesting-depth-of-the-parentheses.py](1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.py)
 - [**Evaluate the Bracket Pairs of a String**](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) — Medium · [evaluate-the-bracket-pairs-of-a-string.py](1934-evaluate-the-bracket-pairs-of-a-string/evaluate-the-bracket-pairs-of-a-string.py)
 - [**Replace All Digits with Characters**](https://leetcode.com/problems/replace-all-digits-with-characters/) — Easy · [replace-all-digits-with-characters.py](1954-replace-all-digits-with-characters/replace-all-digits-with-characters.py)
+- [**Check If String Is a Prefix of Array**](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) — Easy · [check-if-string-is-a-prefix-of-array.py](2093-check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.py)
 - [**Minimum Number of Food Buckets to Feed the Hamsters**](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) — Medium · [minimum-number-of-food-buckets-to-feed-the-hamsters.py](2191-minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.py)
 - [**Check if All A's Appears Before All B's**](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) — Easy · [check-if-all-as-appears-before-all-bs.py](2243-check-if-all-as-appears-before-all-bs/check-if-all-as-appears-before-all-bs.py)
 - [**Calculate Digit Sum of a String**](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) — Easy · [calculate-digit-sum-of-a-string.py](2361-calculate-digit-sum-of-a-string/calculate-digit-sum-of-a-string.py)
@@ -473,7 +475,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 
-### Two Pointers (9)
+### Two Pointers (10)
 
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
 - [**Next Permutation**](https://leetcode.com/problems/next-permutation/) — Medium · [next-permutation.py](31-next-permutation/next-permutation.py)
@@ -481,6 +483,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Rotate Array**](https://leetcode.com/problems/rotate-array/) — Medium · [rotate-array.py](189-rotate-array/rotate-array.py)
 - [**Move Zeroes**](https://leetcode.com/problems/move-zeroes/) — Easy · [move-zeroes.py](283-move-zeroes/move-zeroes.py)
 - [**Find the Distance Value Between Two Arrays**](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) — Easy · [find-the-distance-value-between-two-arrays.py](1486-find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.py)
+- [**Check If String Is a Prefix of Array**](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) — Easy · [check-if-string-is-a-prefix-of-array.py](2093-check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.py)
 - [**Partition Array According to Given Pivot**](https://leetcode.com/problems/partition-array-according-to-given-pivot/) — Medium · [partition-array-according-to-given-pivot.py](2265-partition-array-according-to-given-pivot/partition-array-according-to-given-pivot.py)
 - [**Rearrange Array Elements by Sign**](https://leetcode.com/problems/rearrange-array-elements-by-sign/) — Medium · [rearrange-array-elements-by-sign.py](2271-rearrange-array-elements-by-sign/rearrange-array-elements-by-sign.py)
 - [**First Matching Character From Both Ends**](https://leetcode.com/problems/first-matching-character-from-both-ends/) — Easy · [first-matching-character-from-both-ends.py](4264-first-matching-character-from-both-ends/first-matching-character-from-both-ends.py)

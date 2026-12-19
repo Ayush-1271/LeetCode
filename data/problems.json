@@ -1950,5 +1950,23 @@
         "slug": "enumeration"
       }
     ]
+  },
+  "check-if-string-is-a-prefix-of-array": {
+    "title": "Check If String Is a Prefix of Array",
+    "difficulty": "Easy",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
   }
 }
