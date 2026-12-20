@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **104** |
+| Unique problems solved (solutions in this repository) | **105** |
 | Topics attempted | **49** |
 | Easy | 29 |
-| Medium | 57 |
+| Medium | 58 |
 | Hard | 18 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (71)
+### Array (72)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -55,6 +55,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Fertile Pyramids in a Land**](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) — Hard · [count-fertile-pyramids-in-a-land.py](2193-count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.py)
 - [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
 - [**Find Target Indices After Sorting Array**](https://leetcode.com/problems/find-target-indices-after-sorting-array/) — Easy · [find-target-indices-after-sorting-array.py](2210-find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.py)
+- [**Sum of Subarray Ranges**](https://leetcode.com/problems/sum-of-subarray-ranges/) — Medium · [sum-of-subarray-ranges.py](2227-sum-of-subarray-ranges/sum-of-subarray-ranges.py)
 - [**Partition Array According to Given Pivot**](https://leetcode.com/problems/partition-array-according-to-given-pivot/) — Medium · [partition-array-according-to-given-pivot.py](2265-partition-array-according-to-given-pivot/partition-array-according-to-given-pivot.py)
 - [**Rearrange Array Elements by Sign**](https://leetcode.com/problems/rearrange-array-elements-by-sign/) — Medium · [rearrange-array-elements-by-sign.py](2271-rearrange-array-elements-by-sign/rearrange-array-elements-by-sign.py)
 - [**Minimum Average Difference**](https://leetcode.com/problems/minimum-average-difference/) — Medium · [minimum-average-difference.py](2342-minimum-average-difference/minimum-average-difference.py)
@@ -340,8 +341,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 
-### Monotonic Stack (1)
+### Monotonic Stack (2)
 
+- [**Sum of Subarray Ranges**](https://leetcode.com/problems/sum-of-subarray-ranges/) — Medium · [sum-of-subarray-ranges.py](2227-sum-of-subarray-ranges/sum-of-subarray-ranges.py)
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 
 ### Number Theory (2)
@@ -424,7 +426,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Stack (13)
+### Stack (14)
 
 - [**Valid Parentheses**](https://leetcode.com/problems/valid-parentheses/) — Easy · [valid-parentheses.py](20-valid-parentheses/valid-parentheses.py)
 - [**Longest Valid Parentheses**](https://leetcode.com/problems/longest-valid-parentheses/) — Hard · [longest-valid-parentheses.py](32-longest-valid-parentheses/longest-valid-parentheses.py)
@@ -437,6 +439,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Reverse Substrings Between Each Pair of Parentheses**](https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/) — Medium · [reverse-substrings-between-each-pair-of-parentheses.py](1298-reverse-substrings-between-each-pair-of-parentheses/reverse-substrings-between-each-pair-of-parentheses.py)
 - [**Minimum Insertions to Balance a Parentheses String**](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) — Medium · [minimum-insertions-to-balance-a-parentheses-string.py](1648-minimum-insertions-to-balance-a-parentheses-string/minimum-insertions-to-balance-a-parentheses-string.py)
 - [**Maximum Nesting Depth of the Parentheses**](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) — Easy · [maximum-nesting-depth-of-the-parentheses.py](1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.py)
+- [**Sum of Subarray Ranges**](https://leetcode.com/problems/sum-of-subarray-ranges/) — Medium · [sum-of-subarray-ranges.py](2227-sum-of-subarray-ranges/sum-of-subarray-ranges.py)
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 - [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
 

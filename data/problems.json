@@ -1968,5 +1968,23 @@
         "slug": "string"
       }
     ]
+  },
+  "sum-of-subarray-ranges": {
+    "title": "Sum of Subarray Ranges",
+    "difficulty": "Medium",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Monotonic Stack",
+        "slug": "monotonic-stack"
+      }
+    ]
   }
 }
