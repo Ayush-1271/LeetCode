@@ -6,9 +6,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **105** |
+| Unique problems solved (solutions in this repository) | **106** |
 | Topics attempted | **49** |
-| Easy | 29 |
+| Easy | 30 |
 | Medium | 58 |
 | Hard | 18 |
 
@@ -157,10 +157,11 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
-### Counting (2)
+### Counting (3)
 
 - [**Majority Element**](https://leetcode.com/problems/majority-element/) — Easy · [majority-element.py](169-majority-element/majority-element.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
+- [**Minimum Deletions for At Most K Distinct Characters**](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) — Easy · [minimum-deletions-for-at-most-k-distinct-characters.py](3871-minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.py)
 
 ### Data Stream (1)
 
@@ -243,7 +244,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
-### Greedy (14)
+### Greedy (15)
 
 - [**Valid Parenthesis String**](https://leetcode.com/problems/valid-parenthesis-string/) — Medium · [valid-parenthesis-string.py](678-valid-parenthesis-string/valid-parenthesis-string.py)
 - [**Minimum Add to Make Parentheses Valid**](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) — Medium · [minimum-add-to-make-parentheses-valid.py](957-minimum-add-to-make-parentheses-valid/minimum-add-to-make-parentheses-valid.py)
@@ -255,12 +256,13 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Apply Operations on Array to Maximize Sum of Squares**](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) — Hard · [apply-operations-on-array-to-maximize-sum-of-squares.py](3153-apply-operations-on-array-to-maximize-sum-of-squares/apply-operations-on-array-to-maximize-sum-of-squares.py)
 - [**Maximum Number of Items From Sale I**](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) — Medium · [maximum-number-of-items-from-sale-i.py](3742-maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.py)
 - [**Maximum Number of Items From Sale II**](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) — Medium · [maximum-number-of-items-from-sale-ii.py](3745-maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.py)
+- [**Minimum Deletions for At Most K Distinct Characters**](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) — Easy · [minimum-deletions-for-at-most-k-distinct-characters.py](3871-minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.py)
 - [**Maximize Sum of Squares of Digits**](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) — Medium · [maximize-sum-of-squares-of-digits.py](4084-maximize-sum-of-squares-of-digits/maximize-sum-of-squares-of-digits.py)
 - [**Maximum Product of Three Elements After One Replacement**](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) — Medium · [maximum-product-of-three-elements-after-one-replacement.py](4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.py)
 - [**Minimum Cost to Acquire Required Items**](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) — Medium · [minimum-cost-to-acquire-required-items.py](4147-minimum-cost-to-acquire-required-items/minimum-cost-to-acquire-required-items.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Hash Table (17)
+### Hash Table (18)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Set Matrix Zeroes**](https://leetcode.com/problems/set-matrix-zeroes/) — Medium · [set-matrix-zeroes.py](73-set-matrix-zeroes/set-matrix-zeroes.py)
@@ -279,6 +281,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Subarrays Distinct Element Sum of Squares II**](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) — Hard · [subarrays-distinct-element-sum-of-squares-ii.py](3139-subarrays-distinct-element-sum-of-squares-ii/subarrays-distinct-element-sum-of-squares-ii.py)
 - [**Apply Operations on Array to Maximize Sum of Squares**](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) — Hard · [apply-operations-on-array-to-maximize-sum-of-squares.py](3153-apply-operations-on-array-to-maximize-sum-of-squares/apply-operations-on-array-to-maximize-sum-of-squares.py)
 - [**Minimum Operations to Make Elements Within K Subarrays Equal**](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) — Hard · [minimum-operations-to-make-elements-within-k-subarrays-equal.py](3717-minimum-operations-to-make-elements-within-k-subarrays-equal/minimum-operations-to-make-elements-within-k-subarrays-equal.py)
+- [**Minimum Deletions for At Most K Distinct Characters**](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) — Easy · [minimum-deletions-for-at-most-k-distinct-characters.py](3871-minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.py)
 
 ### Heap (Priority Queue) (5)
 
@@ -407,7 +410,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Subarray With Equal Products**](https://leetcode.com/problems/maximum-subarray-with-equal-products/) — Easy · [maximum-subarray-with-equal-products.py](3702-maximum-subarray-with-equal-products/maximum-subarray-with-equal-products.py)
 - [**Minimum Operations to Make Elements Within K Subarrays Equal**](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) — Hard · [minimum-operations-to-make-elements-within-k-subarrays-equal.py](3717-minimum-operations-to-make-elements-within-k-subarrays-equal/minimum-operations-to-make-elements-within-k-subarrays-equal.py)
 
-### Sorting (16)
+### Sorting (17)
 
 - [**Sort Colors**](https://leetcode.com/problems/sort-colors/) — Medium · [sort-colors.py](75-sort-colors/sort-colors.py)
 - [**Majority Element**](https://leetcode.com/problems/majority-element/) — Easy · [majority-element.py](169-majority-element/majority-element.py)
@@ -422,6 +425,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Zero Request Servers**](https://leetcode.com/problems/count-zero-request-servers/) — Medium · [count-zero-request-servers.py](2833-count-zero-request-servers/count-zero-request-servers.py)
 - [**Maximize Consecutive Elements in an Array After Modification**](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) — Hard · [maximize-consecutive-elements-in-an-array-after-modification.py](3298-maximize-consecutive-elements-in-an-array-after-modification/maximize-consecutive-elements-in-an-array-after-modification.py)
 - [**Maximum Number of Items From Sale II**](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) — Medium · [maximum-number-of-items-from-sale-ii.py](3745-maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.py)
+- [**Minimum Deletions for At Most K Distinct Characters**](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) — Easy · [minimum-deletions-for-at-most-k-distinct-characters.py](3871-minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.py)
 - [**Maximum Product of Three Elements After One Replacement**](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) — Medium · [maximum-product-of-three-elements-after-one-replacement.py](4101-maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.py)
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
@@ -443,7 +447,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 - [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
 
-### String (28)
+### String (29)
 
 - [**Valid Parentheses**](https://leetcode.com/problems/valid-parentheses/) — Easy · [valid-parentheses.py](20-valid-parentheses/valid-parentheses.py)
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
@@ -470,6 +474,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Number of Changes to Make Binary String Beautiful**](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) — Medium · [minimum-number-of-changes-to-make-binary-string-beautiful.py](3174-minimum-number-of-changes-to-make-binary-string-beautiful/minimum-number-of-changes-to-make-binary-string-beautiful.py)
 - [**Reverse Degree of a String**](https://leetcode.com/problems/reverse-degree-of-a-string/) — Easy · [reverse-degree-of-a-string.py](3811-reverse-degree-of-a-string/reverse-degree-of-a-string.py)
 - [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
+- [**Minimum Deletions for At Most K Distinct Characters**](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) — Easy · [minimum-deletions-for-at-most-k-distinct-characters.py](3871-minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.py)
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort a String**](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) — Medium · [minimum-operations-to-sort-a-string.py](4220-minimum-operations-to-sort-a-string/minimum-operations-to-sort-a-string.py)
 - [**First Matching Character From Both Ends**](https://leetcode.com/problems/first-matching-character-from-both-ends/) — Easy · [first-matching-character-from-both-ends.py](4264-first-matching-character-from-both-ends/first-matching-character-from-both-ends.py)

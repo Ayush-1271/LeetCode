@@ -1986,5 +1986,31 @@
         "slug": "monotonic-stack"
       }
     ]
+  },
+  "minimum-deletions-for-at-most-k-distinct-characters": {
+    "title": "Minimum Deletions for At Most K Distinct Characters",
+    "difficulty": "Easy",
+    "topics": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
   }
 }
