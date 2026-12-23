@@ -2012,5 +2012,23 @@
         "slug": "counting"
       }
     ]
+  },
+  "total-appeal-of-a-string": {
+    "title": "Total Appeal of A String",
+    "difficulty": "Hard",
+    "topics": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
   }
 }

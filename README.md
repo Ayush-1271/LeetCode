@@ -6,11 +6,11 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **106** |
+| Unique problems solved (solutions in this repository) | **107** |
 | Topics attempted | **49** |
 | Easy | 30 |
 | Medium | 58 |
-| Hard | 18 |
+| Hard | 19 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
@@ -189,7 +189,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Dynamic Programming (20)
+### Dynamic Programming (21)
 
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
 - [**Longest Valid Parentheses**](https://leetcode.com/problems/longest-valid-parentheses/) — Hard · [longest-valid-parentheses.py](32-longest-valid-parentheses/longest-valid-parentheses.py)
@@ -201,6 +201,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Number of Sub-arrays With Odd Sum**](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) — Medium · [number-of-sub-arrays-with-odd-sum.py](1631-number-of-sub-arrays-with-odd-sum/number-of-sub-arrays-with-odd-sum.py)
 - [**Minimum Number of Food Buckets to Feed the Hamsters**](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) — Medium · [minimum-number-of-food-buckets-to-feed-the-hamsters.py](2191-minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.py)
 - [**Count Fertile Pyramids in a Land**](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) — Hard · [count-fertile-pyramids-in-a-land.py](2193-count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.py)
+- [**Total Appeal of A String**](https://leetcode.com/problems/total-appeal-of-a-string/) — Hard · [total-appeal-of-a-string.py](2340-total-appeal-of-a-string/total-appeal-of-a-string.py)
 - [** Check if There Is a Valid Parentheses String Path**](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) — Hard · [check-if-there-is-a-valid-parentheses-string-path.py](2349-check-if-there-is-a-valid-parentheses-string-path/check-if-there-is-a-valid-parentheses-string-path.py)
 - [**Maximize Consecutive Elements in an Array After Modification**](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) — Hard · [maximize-consecutive-elements-in-an-array-after-modification.py](3298-maximize-consecutive-elements-in-an-array-after-modification/maximize-consecutive-elements-in-an-array-after-modification.py)
 - [**Minimum Operations to Make Elements Within K Subarrays Equal**](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) — Hard · [minimum-operations-to-make-elements-within-k-subarrays-equal.py](3717-minimum-operations-to-make-elements-within-k-subarrays-equal/minimum-operations-to-make-elements-within-k-subarrays-equal.py)
@@ -262,7 +263,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Cost to Acquire Required Items**](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) — Medium · [minimum-cost-to-acquire-required-items.py](4147-minimum-cost-to-acquire-required-items/minimum-cost-to-acquire-required-items.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Hash Table (18)
+### Hash Table (19)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Set Matrix Zeroes**](https://leetcode.com/problems/set-matrix-zeroes/) — Medium · [set-matrix-zeroes.py](73-set-matrix-zeroes/set-matrix-zeroes.py)
@@ -276,6 +277,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Number of Non-Overlapping Substrings**](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) — Hard · [maximum-number-of-non-overlapping-substrings.py](1644-maximum-number-of-non-overlapping-substrings/maximum-number-of-non-overlapping-substrings.py)
 - [**Minimum Operations to Reduce X to Zero**](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) — Medium · [minimum-operations-to-reduce-x-to-zero.py](1776-minimum-operations-to-reduce-x-to-zero/minimum-operations-to-reduce-x-to-zero.py)
 - [**Evaluate the Bracket Pairs of a String**](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) — Medium · [evaluate-the-bracket-pairs-of-a-string.py](1934-evaluate-the-bracket-pairs-of-a-string/evaluate-the-bracket-pairs-of-a-string.py)
+- [**Total Appeal of A String**](https://leetcode.com/problems/total-appeal-of-a-string/) — Hard · [total-appeal-of-a-string.py](2340-total-appeal-of-a-string/total-appeal-of-a-string.py)
 - [**Replace Elements in an Array**](https://leetcode.com/problems/replace-elements-in-an-array/) — Medium · [replace-elements-in-an-array.py](2388-replace-elements-in-an-array/replace-elements-in-an-array.py)
 - [**Count Zero Request Servers**](https://leetcode.com/problems/count-zero-request-servers/) — Medium · [count-zero-request-servers.py](2833-count-zero-request-servers/count-zero-request-servers.py)
 - [**Subarrays Distinct Element Sum of Squares II**](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) — Hard · [subarrays-distinct-element-sum-of-squares-ii.py](3139-subarrays-distinct-element-sum-of-squares-ii/subarrays-distinct-element-sum-of-squares-ii.py)
@@ -447,7 +449,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 - [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
 
-### String (29)
+### String (30)
 
 - [**Valid Parentheses**](https://leetcode.com/problems/valid-parentheses/) — Easy · [valid-parentheses.py](20-valid-parentheses/valid-parentheses.py)
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
@@ -469,6 +471,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Check If String Is a Prefix of Array**](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) — Easy · [check-if-string-is-a-prefix-of-array.py](2093-check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.py)
 - [**Minimum Number of Food Buckets to Feed the Hamsters**](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) — Medium · [minimum-number-of-food-buckets-to-feed-the-hamsters.py](2191-minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.py)
 - [**Check if All A's Appears Before All B's**](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) — Easy · [check-if-all-as-appears-before-all-bs.py](2243-check-if-all-as-appears-before-all-bs/check-if-all-as-appears-before-all-bs.py)
+- [**Total Appeal of A String**](https://leetcode.com/problems/total-appeal-of-a-string/) — Hard · [total-appeal-of-a-string.py](2340-total-appeal-of-a-string/total-appeal-of-a-string.py)
 - [**Calculate Digit Sum of a String**](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) — Easy · [calculate-digit-sum-of-a-string.py](2361-calculate-digit-sum-of-a-string/calculate-digit-sum-of-a-string.py)
 - [**Count Days Spent Together**](https://leetcode.com/problems/count-days-spent-together/) — Easy · [count-days-spent-together.py](2496-count-days-spent-together/count-days-spent-together.py)
 - [**Minimum Number of Changes to Make Binary String Beautiful**](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) — Medium · [minimum-number-of-changes-to-make-binary-string-beautiful.py](3174-minimum-number-of-changes-to-make-binary-string-beautiful/minimum-number-of-changes-to-make-binary-string-beautiful.py)
