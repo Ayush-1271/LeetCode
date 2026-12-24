@@ -2030,5 +2030,19 @@
         "slug": "dynamic-programming"
       }
     ]
+  },
+  "bulb-switcher": {
+    "title": "Bulb Switcher",
+    "difficulty": "Medium",
+    "topics": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Brainteaser",
+        "slug": "brainteaser"
+      }
+    ]
   }
 }

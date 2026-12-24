@@ -6,10 +6,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **107** |
-| Topics attempted | **49** |
+| Unique problems solved (solutions in this repository) | **108** |
+| Topics attempted | **50** |
 | Easy | 30 |
-| Medium | 58 |
+| Medium | 59 |
 | Hard | 19 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
@@ -138,6 +138,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Insertions to Balance a Parentheses String**](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) — Medium · [minimum-insertions-to-balance-a-parentheses-string.py](1648-minimum-insertions-to-balance-a-parentheses-string/minimum-insertions-to-balance-a-parentheses-string.py)
 - [**Maximum Nesting Depth of the Parentheses**](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) — Easy · [maximum-nesting-depth-of-the-parentheses.py](1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.py)
 - [** Check if There Is a Valid Parentheses String Path**](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) — Hard · [check-if-there-is-a-valid-parentheses-string-path.py](2349-check-if-there-is-a-valid-parentheses-string-path/check-if-there-is-a-valid-parentheses-string-path.py)
+
+### Brainteaser (1)
+
+- [**Bulb Switcher**](https://leetcode.com/problems/bulb-switcher/) — Medium · [bulb-switcher.py](319-bulb-switcher/bulb-switcher.py)
 
 ### Breadth-First Search (7)
 
@@ -301,10 +305,11 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
-### Math (20)
+### Math (21)
 
 - [**Rotate Image**](https://leetcode.com/problems/rotate-image/) — Medium · [rotate-image.py](48-rotate-image/rotate-image.py)
 - [**Rotate Array**](https://leetcode.com/problems/rotate-array/) — Medium · [rotate-array.py](189-rotate-array/rotate-array.py)
+- [**Bulb Switcher**](https://leetcode.com/problems/bulb-switcher/) — Medium · [bulb-switcher.py](319-bulb-switcher/bulb-switcher.py)
 - [**Minimum Moves to Equal Array Elements**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) — Medium · [minimum-moves-to-equal-array-elements.py](453-minimum-moves-to-equal-array-elements/minimum-moves-to-equal-array-elements.py)
 - [**Minimum Moves to Equal Array Elements II**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) — Medium · [minimum-moves-to-equal-array-elements-ii.py](462-minimum-moves-to-equal-array-elements-ii/minimum-moves-to-equal-array-elements-ii.py)
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
