@@ -6,10 +6,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **108** |
+| Unique problems solved (solutions in this repository) | **109** |
 | Topics attempted | **50** |
 | Easy | 30 |
-| Medium | 59 |
+| Medium | 60 |
 | Hard | 19 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
@@ -112,9 +112,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Find Target Indices After Sorting Array**](https://leetcode.com/problems/find-target-indices-after-sorting-array/) — Easy · [find-target-indices-after-sorting-array.py](2210-find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.py)
 - [**Minimum Sum of Squared Difference**](https://leetcode.com/problems/minimum-sum-of-squared-difference/) — Medium · [minimum-sum-of-squared-difference.py](2418-minimum-sum-of-squared-difference/minimum-sum-of-squared-difference.py)
 
-### Bit Manipulation (5)
+### Bit Manipulation (6)
 
 - [**Single Number**](https://leetcode.com/problems/single-number/) — Easy · [single-number.py](136-single-number/single-number.py)
+- [**Bulb Switcher II**](https://leetcode.com/problems/bulb-switcher-ii/) — Medium · [bulb-switcher-ii.py](672-bulb-switcher-ii/bulb-switcher-ii.py)
 - [**Apply Operations on Array to Maximize Sum of Squares**](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) — Hard · [apply-operations-on-array-to-maximize-sum-of-squares.py](3153-apply-operations-on-array-to-maximize-sum-of-squares/apply-operations-on-array-to-maximize-sum-of-squares.py)
 - [**Maximum K to Sort a Permutation**](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) — Medium · [maximum-k-to-sort-a-permutation.py](3950-maximum-k-to-sort-a-permutation/maximum-k-to-sort-a-permutation.py)
 - [**Minimum XOR Path in a Grid**](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) — Medium · [minimum-xor-path-in-a-grid.py](4205-minimum-xor-path-in-a-grid/minimum-xor-path-in-a-grid.py)
@@ -143,9 +144,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Bulb Switcher**](https://leetcode.com/problems/bulb-switcher/) — Medium · [bulb-switcher.py](319-bulb-switcher/bulb-switcher.py)
 
-### Breadth-First Search (7)
+### Breadth-First Search (8)
 
 - [**Remove Invalid Parentheses**](https://leetcode.com/problems/remove-invalid-parentheses/) — Hard · [remove-invalid-parentheses.py](301-remove-invalid-parentheses/remove-invalid-parentheses.py)
+- [**Bulb Switcher II**](https://leetcode.com/problems/bulb-switcher-ii/) — Medium · [bulb-switcher-ii.py](672-bulb-switcher-ii/bulb-switcher-ii.py)
 - [**Brace Expansion II**](https://leetcode.com/problems/brace-expansion-ii/) — Hard · [brace-expansion-ii.py](1188-brace-expansion-ii/brace-expansion-ii.py)
 - [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
@@ -171,8 +173,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Product of the Last K Numbers**](https://leetcode.com/problems/product-of-the-last-k-numbers/) — Medium · [product-of-the-last-k-numbers.py](1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.py)
 
-### Depth-First Search (7)
+### Depth-First Search (8)
 
+- [**Bulb Switcher II**](https://leetcode.com/problems/bulb-switcher-ii/) — Medium · [bulb-switcher-ii.py](672-bulb-switcher-ii/bulb-switcher-ii.py)
 - [**Smallest String With Swaps**](https://leetcode.com/problems/smallest-string-with-swaps/) — Medium · [smallest-string-with-swaps.py](1308-smallest-string-with-swaps/smallest-string-with-swaps.py)
 - [**Number of Closed Islands**](https://leetcode.com/problems/number-of-closed-islands/) — Medium · [number-of-closed-islands.py](1380-number-of-closed-islands/number-of-closed-islands.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
@@ -305,13 +308,14 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
-### Math (21)
+### Math (22)
 
 - [**Rotate Image**](https://leetcode.com/problems/rotate-image/) — Medium · [rotate-image.py](48-rotate-image/rotate-image.py)
 - [**Rotate Array**](https://leetcode.com/problems/rotate-array/) — Medium · [rotate-array.py](189-rotate-array/rotate-array.py)
 - [**Bulb Switcher**](https://leetcode.com/problems/bulb-switcher/) — Medium · [bulb-switcher.py](319-bulb-switcher/bulb-switcher.py)
 - [**Minimum Moves to Equal Array Elements**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) — Medium · [minimum-moves-to-equal-array-elements.py](453-minimum-moves-to-equal-array-elements/minimum-moves-to-equal-array-elements.py)
 - [**Minimum Moves to Equal Array Elements II**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) — Medium · [minimum-moves-to-equal-array-elements-ii.py](462-minimum-moves-to-equal-array-elements-ii/minimum-moves-to-equal-array-elements-ii.py)
+- [**Bulb Switcher II**](https://leetcode.com/problems/bulb-switcher-ii/) — Medium · [bulb-switcher-ii.py](672-bulb-switcher-ii/bulb-switcher-ii.py)
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 - [**Product of the Last K Numbers**](https://leetcode.com/problems/product-of-the-last-k-numbers/) — Medium · [product-of-the-last-k-numbers.py](1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.py)
 - [**Circle and Rectangle Overlapping**](https://leetcode.com/problems/circle-and-rectangle-overlapping/) — Medium · [circle-and-rectangle-overlapping.py](1501-circle-and-rectangle-overlapping/circle-and-rectangle-overlapping.py)
