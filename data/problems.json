@@ -2066,5 +2066,23 @@
         "slug": "breadth-first-search"
       }
     ]
+  },
+  "traffic-signal-color": {
+    "title": "Traffic Signal Color",
+    "difficulty": "Easy",
+    "topics": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
+      }
+    ]
   }
 }

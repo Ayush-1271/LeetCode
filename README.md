@@ -6,9 +6,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **109** |
+| Unique problems solved (solutions in this repository) | **110** |
 | Topics attempted | **50** |
-| Easy | 30 |
+| Easy | 31 |
 | Medium | 60 |
 | Hard | 19 |
 
@@ -308,7 +308,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
-### Math (22)
+### Math (23)
 
 - [**Rotate Image**](https://leetcode.com/problems/rotate-image/) — Medium · [rotate-image.py](48-rotate-image/rotate-image.py)
 - [**Rotate Array**](https://leetcode.com/problems/rotate-array/) — Medium · [rotate-array.py](189-rotate-array/rotate-array.py)
@@ -332,6 +332,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Moves to Equal Array Elements III**](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) — Easy · [minimum-moves-to-equal-array-elements-iii.py](4116-minimum-moves-to-equal-array-elements-iii/minimum-moves-to-equal-array-elements-iii.py)
 - [**Minimum Cost to Acquire Required Items**](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) — Medium · [minimum-cost-to-acquire-required-items.py](4147-minimum-cost-to-acquire-required-items/minimum-cost-to-acquire-required-items.py)
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
+- [**Traffic Signal Color**](https://leetcode.com/problems/traffic-signal-color/) — Easy · [traffic-signal-color.py](4275-traffic-signal-color/traffic-signal-color.py)
 
 ### Matrix (11)
 
@@ -399,7 +400,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
 
-### Simulation (9)
+### Simulation (10)
 
 - [**Spiral Matrix**](https://leetcode.com/problems/spiral-matrix/) — Medium · [spiral-matrix.py](54-spiral-matrix/spiral-matrix.py)
 - [**Find Servers That Handled Most Number of Requests**](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) — Hard · [find-servers-that-handled-most-number-of-requests.py](1710-find-servers-that-handled-most-number-of-requests/find-servers-that-handled-most-number-of-requests.py)
@@ -410,6 +411,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Stone Removal Game**](https://leetcode.com/problems/stone-removal-game/) — Easy · [stone-removal-game.py](3625-stone-removal-game/stone-removal-game.py)
 - [**Reverse Degree of a String**](https://leetcode.com/problems/reverse-degree-of-a-string/) — Easy · [reverse-degree-of-a-string.py](3811-reverse-degree-of-a-string/reverse-degree-of-a-string.py)
 - [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
+- [**Traffic Signal Color**](https://leetcode.com/problems/traffic-signal-color/) — Easy · [traffic-signal-color.py](4275-traffic-signal-color/traffic-signal-color.py)
 
 ### Sliding Window (7)
 
@@ -458,7 +460,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 - [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
 
-### String (30)
+### String (31)
 
 - [**Valid Parentheses**](https://leetcode.com/problems/valid-parentheses/) — Easy · [valid-parentheses.py](20-valid-parentheses/valid-parentheses.py)
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
@@ -490,6 +492,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort a String**](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) — Medium · [minimum-operations-to-sort-a-string.py](4220-minimum-operations-to-sort-a-string/minimum-operations-to-sort-a-string.py)
 - [**First Matching Character From Both Ends**](https://leetcode.com/problems/first-matching-character-from-both-ends/) — Easy · [first-matching-character-from-both-ends.py](4264-first-matching-character-from-both-ends/first-matching-character-from-both-ends.py)
+- [**Traffic Signal Color**](https://leetcode.com/problems/traffic-signal-color/) — Easy · [traffic-signal-color.py](4275-traffic-signal-color/traffic-signal-color.py)
 
 ### Tree (1)
 
