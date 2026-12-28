@@ -2084,5 +2084,19 @@
         "slug": "simulation"
       }
     ]
+  },
+  "minimum-lights-to-illuminate-a-road": {
+    "title": "Minimum Lights to Illuminate a Road",
+    "difficulty": "Medium",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
   }
 }

@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **110** |
+| Unique problems solved (solutions in this repository) | **111** |
 | Topics attempted | **50** |
 | Easy | 31 |
-| Medium | 60 |
+| Medium | 61 |
 | Hard | 19 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (72)
+### Array (73)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -90,6 +90,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Longest Arithmetic Sequence After Changing At Most One Element**](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) — Medium · [longest-arithmetic-sequence-after-changing-at-most-one-element.py](4230-longest-arithmetic-sequence-after-changing-at-most-one-element/longest-arithmetic-sequence-after-changing-at-most-one-element.py)
 - [**Sum of Sortable Integers**](https://leetcode.com/problems/sum-of-sortable-integers/) — Hard · [sum-of-sortable-integers.py](4257-sum-of-sortable-integers/sum-of-sortable-integers.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
+- [**Minimum Lights to Illuminate a Road**](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) — Medium · [minimum-lights-to-illuminate-a-road.py](4330-minimum-lights-to-illuminate-a-road/minimum-lights-to-illuminate-a-road.py)
 
 ### Backtracking (3)
 
@@ -370,7 +371,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Find Servers That Handled Most Number of Requests**](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) — Hard · [find-servers-that-handled-most-number-of-requests.py](1710-find-servers-that-handled-most-number-of-requests/find-servers-that-handled-most-number-of-requests.py)
 
-### Prefix Sum (7)
+### Prefix Sum (8)
 
 - [**Subarray Sum Equals K**](https://leetcode.com/problems/subarray-sum-equals-k/) — Medium · [subarray-sum-equals-k.py](560-subarray-sum-equals-k/subarray-sum-equals-k.py)
 - [**Product of the Last K Numbers**](https://leetcode.com/problems/product-of-the-last-k-numbers/) — Medium · [product-of-the-last-k-numbers.py](1477-product-of-the-last-k-numbers/product-of-the-last-k-numbers.py)
@@ -379,6 +380,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Average Difference**](https://leetcode.com/problems/minimum-average-difference/) — Medium · [minimum-average-difference.py](2342-minimum-average-difference/minimum-average-difference.py)
 - [**Minimum Positive Sum Subarray **](https://leetcode.com/problems/minimum-positive-sum-subarray/) — Easy · [minimum-positive-sum-subarray.py](3644-minimum-positive-sum-subarray/minimum-positive-sum-subarray.py)
 - [**Number of ZigZag Arrays I**](https://leetcode.com/problems/number-of-zigzag-arrays-i/) — Hard · [number-of-zigzag-arrays-i.py](3962-number-of-zigzag-arrays-i/number-of-zigzag-arrays-i.py)
+- [**Minimum Lights to Illuminate a Road**](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) — Medium · [minimum-lights-to-illuminate-a-road.py](4330-minimum-lights-to-illuminate-a-road/minimum-lights-to-illuminate-a-road.py)
 
 ### Queue (1)
 
