@@ -2098,5 +2098,35 @@
         "slug": "prefix-sum"
       }
     ]
+  },
+  "maximum-profit-from-valid-topological-order-in-dag": {
+    "title": "Maximum Profit from Valid Topological Order in DAG",
+    "difficulty": "Hard",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      },
+      {
+        "name": "Topological Sort",
+        "slug": "topological-sort"
+      },
+      {
+        "name": "Bitmask",
+        "slug": "bitmask"
+      }
+    ]
   }
 }

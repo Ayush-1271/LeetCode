@@ -6,17 +6,17 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **111** |
-| Topics attempted | **50** |
+| Unique problems solved (solutions in this repository) | **112** |
+| Topics attempted | **52** |
 | Easy | 31 |
 | Medium | 61 |
-| Hard | 19 |
+| Hard | 20 |
 
 > A problem is counted once, even if it has multiple solution files or belongs to multiple topics.
 
 ## Solutions by Topic
 
-### Array (73)
+### Array (74)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -75,6 +75,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Number of Items From Sale I**](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) — Medium · [maximum-number-of-items-from-sale-i.py](3742-maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.py)
 - [**Maximum Number of Items From Sale II**](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) — Medium · [maximum-number-of-items-from-sale-ii.py](3745-maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.py)
 - [**Count Islands With Total Value Divisible by K**](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) — Medium · [count-islands-with-total-value-divisible-by-k.py](3823-count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.py)
+- [**Maximum Profit from Valid Topological Order in DAG**](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) — Hard · [maximum-profit-from-valid-topological-order-in-dag.py](3826-maximum-profit-from-valid-topological-order-in-dag/maximum-profit-from-valid-topological-order-in-dag.py)
 - [**Find X Value of Array I**](https://leetcode.com/problems/find-x-value-of-array-i/) — Medium · [find-x-value-of-array-i.py](3831-find-x-value-of-array-i/find-x-value-of-array-i.py)
 - [**Find X Value of Array II**](https://leetcode.com/problems/find-x-value-of-array-ii/) — Hard · [find-x-value-of-array-ii.py](3840-find-x-value-of-array-ii/find-x-value-of-array-ii.py)
 - [**Smallest Index With Digit Sum Equal to Index**](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) — Easy · [smallest-index-with-digit-sum-equal-to-index.py](3869-smallest-index-with-digit-sum-equal-to-index/smallest-index-with-digit-sum-equal-to-index.py)
@@ -113,14 +114,19 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Find Target Indices After Sorting Array**](https://leetcode.com/problems/find-target-indices-after-sorting-array/) — Easy · [find-target-indices-after-sorting-array.py](2210-find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.py)
 - [**Minimum Sum of Squared Difference**](https://leetcode.com/problems/minimum-sum-of-squared-difference/) — Medium · [minimum-sum-of-squared-difference.py](2418-minimum-sum-of-squared-difference/minimum-sum-of-squared-difference.py)
 
-### Bit Manipulation (6)
+### Bit Manipulation (7)
 
 - [**Single Number**](https://leetcode.com/problems/single-number/) — Easy · [single-number.py](136-single-number/single-number.py)
 - [**Bulb Switcher II**](https://leetcode.com/problems/bulb-switcher-ii/) — Medium · [bulb-switcher-ii.py](672-bulb-switcher-ii/bulb-switcher-ii.py)
 - [**Apply Operations on Array to Maximize Sum of Squares**](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) — Hard · [apply-operations-on-array-to-maximize-sum-of-squares.py](3153-apply-operations-on-array-to-maximize-sum-of-squares/apply-operations-on-array-to-maximize-sum-of-squares.py)
+- [**Maximum Profit from Valid Topological Order in DAG**](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) — Hard · [maximum-profit-from-valid-topological-order-in-dag.py](3826-maximum-profit-from-valid-topological-order-in-dag/maximum-profit-from-valid-topological-order-in-dag.py)
 - [**Maximum K to Sort a Permutation**](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) — Medium · [maximum-k-to-sort-a-permutation.py](3950-maximum-k-to-sort-a-permutation/maximum-k-to-sort-a-permutation.py)
 - [**Minimum XOR Path in a Grid**](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) — Medium · [minimum-xor-path-in-a-grid.py](4205-minimum-xor-path-in-a-grid/minimum-xor-path-in-a-grid.py)
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
+
+### Bitmask (1)
+
+- [**Maximum Profit from Valid Topological Order in DAG**](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) — Hard · [maximum-profit-from-valid-topological-order-in-dag.py](3826-maximum-profit-from-valid-topological-order-in-dag/maximum-profit-from-valid-topological-order-in-dag.py)
 
 ### Boyer–Moore Majority Vote Algorithm (1)
 
@@ -197,7 +203,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Dynamic Programming (21)
+### Dynamic Programming (22)
 
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
 - [**Longest Valid Parentheses**](https://leetcode.com/problems/longest-valid-parentheses/) — Hard · [longest-valid-parentheses.py](32-longest-valid-parentheses/longest-valid-parentheses.py)
@@ -214,6 +220,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximize Consecutive Elements in an Array After Modification**](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) — Hard · [maximize-consecutive-elements-in-an-array-after-modification.py](3298-maximize-consecutive-elements-in-an-array-after-modification/maximize-consecutive-elements-in-an-array-after-modification.py)
 - [**Minimum Operations to Make Elements Within K Subarrays Equal**](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) — Hard · [minimum-operations-to-make-elements-within-k-subarrays-equal.py](3717-minimum-operations-to-make-elements-within-k-subarrays-equal/minimum-operations-to-make-elements-within-k-subarrays-equal.py)
 - [**Maximum Number of Items From Sale I**](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) — Medium · [maximum-number-of-items-from-sale-i.py](3742-maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.py)
+- [**Maximum Profit from Valid Topological Order in DAG**](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) — Hard · [maximum-profit-from-valid-topological-order-in-dag.py](3826-maximum-profit-from-valid-topological-order-in-dag/maximum-profit-from-valid-topological-order-in-dag.py)
 - [**Find X Value of Array I**](https://leetcode.com/problems/find-x-value-of-array-i/) — Medium · [find-x-value-of-array-i.py](3831-find-x-value-of-array-i/find-x-value-of-array-i.py)
 - [**Twisted Mirror Path Count**](https://leetcode.com/problems/twisted-mirror-path-count/) — Medium · [twisted-mirror-path-count.py](3938-twisted-mirror-path-count/twisted-mirror-path-count.py)
 - [**Number of ZigZag Arrays I**](https://leetcode.com/problems/number-of-zigzag-arrays-i/) — Hard · [number-of-zigzag-arrays-i.py](3962-number-of-zigzag-arrays-i/number-of-zigzag-arrays-i.py)
@@ -244,10 +251,11 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Circle and Rectangle Overlapping**](https://leetcode.com/problems/circle-and-rectangle-overlapping/) — Medium · [circle-and-rectangle-overlapping.py](1501-circle-and-rectangle-overlapping/circle-and-rectangle-overlapping.py)
 
-### Graph Theory (2)
+### Graph Theory (3)
 
 - [**Process Restricted Friend Requests**](https://leetcode.com/problems/process-restricted-friend-requests/) — Hard · [process-restricted-friend-requests.py](2198-process-restricted-friend-requests/process-restricted-friend-requests.py)
 - [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
+- [**Maximum Profit from Valid Topological Order in DAG**](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) — Hard · [maximum-profit-from-valid-topological-order-in-dag.py](3826-maximum-profit-from-valid-topological-order-in-dag/maximum-profit-from-valid-topological-order-in-dag.py)
 
 ### Greatest Common Divisor (1)
 
@@ -495,6 +503,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Operations to Sort a String**](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) — Medium · [minimum-operations-to-sort-a-string.py](4220-minimum-operations-to-sort-a-string/minimum-operations-to-sort-a-string.py)
 - [**First Matching Character From Both Ends**](https://leetcode.com/problems/first-matching-character-from-both-ends/) — Easy · [first-matching-character-from-both-ends.py](4264-first-matching-character-from-both-ends/first-matching-character-from-both-ends.py)
 - [**Traffic Signal Color**](https://leetcode.com/problems/traffic-signal-color/) — Easy · [traffic-signal-color.py](4275-traffic-signal-color/traffic-signal-color.py)
+
+### Topological Sort (1)
+
+- [**Maximum Profit from Valid Topological Order in DAG**](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) — Hard · [maximum-profit-from-valid-topological-order-in-dag.py](3826-maximum-profit-from-valid-topological-order-in-dag/maximum-profit-from-valid-topological-order-in-dag.py)
 
 ### Tree (1)
 
