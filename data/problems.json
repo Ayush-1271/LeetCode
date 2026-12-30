@@ -2128,5 +2128,27 @@
         "slug": "bitmask"
       }
     ]
+  },
+  "kth-distinct-string-in-an-array": {
+    "title": "Kth Distinct String in an Array",
+    "difficulty": "Easy",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Counting",
+        "slug": "counting"
+      }
+    ]
   }
 }

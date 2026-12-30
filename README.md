@@ -6,9 +6,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **112** |
+| Unique problems solved (solutions in this repository) | **113** |
 | Topics attempted | **52** |
-| Easy | 31 |
+| Easy | 32 |
 | Medium | 61 |
 | Hard | 20 |
 
@@ -16,7 +16,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 ## Solutions by Topic
 
-### Array (74)
+### Array (75)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Remove Duplicates from Sorted Array**](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Easy · [remove-duplicates-from-sorted-array.py](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py)
@@ -52,6 +52,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Process Tasks Using Servers**](https://leetcode.com/problems/process-tasks-using-servers/) — Medium · [process-tasks-using-servers.py](2012-process-tasks-using-servers/process-tasks-using-servers.py)
 - [**Check If String Is a Prefix of Array**](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) — Easy · [check-if-string-is-a-prefix-of-array.py](2093-check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.py)
 - [**Find All Groups of Farmland**](https://leetcode.com/problems/find-all-groups-of-farmland/) — Medium · [find-all-groups-of-farmland.py](2103-find-all-groups-of-farmland/find-all-groups-of-farmland.py)
+- [**Kth Distinct String in an Array**](https://leetcode.com/problems/kth-distinct-string-in-an-array/) — Easy · [kth-distinct-string-in-an-array.py](2163-kth-distinct-string-in-an-array/kth-distinct-string-in-an-array.py)
 - [**Count Fertile Pyramids in a Land**](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) — Hard · [count-fertile-pyramids-in-a-land.py](2193-count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.py)
 - [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
 - [**Find Target Indices After Sorting Array**](https://leetcode.com/problems/find-target-indices-after-sorting-array/) — Easy · [find-target-indices-after-sorting-array.py](2210-find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.py)
@@ -170,10 +171,11 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 
-### Counting (3)
+### Counting (4)
 
 - [**Majority Element**](https://leetcode.com/problems/majority-element/) — Easy · [majority-element.py](169-majority-element/majority-element.py)
 - [**Count Servers that Communicate**](https://leetcode.com/problems/count-servers-that-communicate/) — Medium · [count-servers-that-communicate.py](1396-count-servers-that-communicate/count-servers-that-communicate.py)
+- [**Kth Distinct String in an Array**](https://leetcode.com/problems/kth-distinct-string-in-an-array/) — Easy · [kth-distinct-string-in-an-array.py](2163-kth-distinct-string-in-an-array/kth-distinct-string-in-an-array.py)
 - [**Minimum Deletions for At Most K Distinct Characters**](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) — Easy · [minimum-deletions-for-at-most-k-distinct-characters.py](3871-minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.py)
 
 ### Data Stream (1)
@@ -279,7 +281,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Minimum Cost to Acquire Required Items**](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) — Medium · [minimum-cost-to-acquire-required-items.py](4147-minimum-cost-to-acquire-required-items/minimum-cost-to-acquire-required-items.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Hash Table (19)
+### Hash Table (20)
 
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) — Easy · [two-sum.py](1-two-sum/two-sum.py)
 - [**Set Matrix Zeroes**](https://leetcode.com/problems/set-matrix-zeroes/) — Medium · [set-matrix-zeroes.py](73-set-matrix-zeroes/set-matrix-zeroes.py)
@@ -293,6 +295,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Maximum Number of Non-Overlapping Substrings**](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) — Hard · [maximum-number-of-non-overlapping-substrings.py](1644-maximum-number-of-non-overlapping-substrings/maximum-number-of-non-overlapping-substrings.py)
 - [**Minimum Operations to Reduce X to Zero**](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) — Medium · [minimum-operations-to-reduce-x-to-zero.py](1776-minimum-operations-to-reduce-x-to-zero/minimum-operations-to-reduce-x-to-zero.py)
 - [**Evaluate the Bracket Pairs of a String**](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) — Medium · [evaluate-the-bracket-pairs-of-a-string.py](1934-evaluate-the-bracket-pairs-of-a-string/evaluate-the-bracket-pairs-of-a-string.py)
+- [**Kth Distinct String in an Array**](https://leetcode.com/problems/kth-distinct-string-in-an-array/) — Easy · [kth-distinct-string-in-an-array.py](2163-kth-distinct-string-in-an-array/kth-distinct-string-in-an-array.py)
 - [**Total Appeal of A String**](https://leetcode.com/problems/total-appeal-of-a-string/) — Hard · [total-appeal-of-a-string.py](2340-total-appeal-of-a-string/total-appeal-of-a-string.py)
 - [**Replace Elements in an Array**](https://leetcode.com/problems/replace-elements-in-an-array/) — Medium · [replace-elements-in-an-array.py](2388-replace-elements-in-an-array/replace-elements-in-an-array.py)
 - [**Count Zero Request Servers**](https://leetcode.com/problems/count-zero-request-servers/) — Medium · [count-zero-request-servers.py](2833-count-zero-request-servers/count-zero-request-servers.py)
@@ -470,7 +473,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Count Non-Decreasing Subarrays After K Operations**](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) — Hard · [count-non-decreasing-subarrays-after-k-operations.py](3674-count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.py)
 - [**Resulting String After Adjacent Removals**](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) — Medium · [resulting-string-after-adjacent-removals.py](3860-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.py)
 
-### String (31)
+### String (32)
 
 - [**Valid Parentheses**](https://leetcode.com/problems/valid-parentheses/) — Easy · [valid-parentheses.py](20-valid-parentheses/valid-parentheses.py)
 - [**Generate Parentheses**](https://leetcode.com/problems/generate-parentheses/) — Medium · [generate-parentheses.py](22-generate-parentheses/generate-parentheses.py)
@@ -490,6 +493,7 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Evaluate the Bracket Pairs of a String**](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) — Medium · [evaluate-the-bracket-pairs-of-a-string.py](1934-evaluate-the-bracket-pairs-of-a-string/evaluate-the-bracket-pairs-of-a-string.py)
 - [**Replace All Digits with Characters**](https://leetcode.com/problems/replace-all-digits-with-characters/) — Easy · [replace-all-digits-with-characters.py](1954-replace-all-digits-with-characters/replace-all-digits-with-characters.py)
 - [**Check If String Is a Prefix of Array**](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) — Easy · [check-if-string-is-a-prefix-of-array.py](2093-check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.py)
+- [**Kth Distinct String in an Array**](https://leetcode.com/problems/kth-distinct-string-in-an-array/) — Easy · [kth-distinct-string-in-an-array.py](2163-kth-distinct-string-in-an-array/kth-distinct-string-in-an-array.py)
 - [**Minimum Number of Food Buckets to Feed the Hamsters**](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) — Medium · [minimum-number-of-food-buckets-to-feed-the-hamsters.py](2191-minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.py)
 - [**Check if All A's Appears Before All B's**](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) — Easy · [check-if-all-as-appears-before-all-bs.py](2243-check-if-all-as-appears-before-all-bs/check-if-all-as-appears-before-all-bs.py)
 - [**Total Appeal of A String**](https://leetcode.com/problems/total-appeal-of-a-string/) — Hard · [total-appeal-of-a-string.py](2340-total-appeal-of-a-string/total-appeal-of-a-string.py)
