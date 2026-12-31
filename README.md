@@ -6,9 +6,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **113** |
+| Unique problems solved (solutions in this repository) | **114** |
 | Topics attempted | **52** |
-| Easy | 32 |
+| Easy | 33 |
 | Medium | 61 |
 | Hard | 20 |
 
@@ -253,8 +253,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 - [**Circle and Rectangle Overlapping**](https://leetcode.com/problems/circle-and-rectangle-overlapping/) — Medium · [circle-and-rectangle-overlapping.py](1501-circle-and-rectangle-overlapping/circle-and-rectangle-overlapping.py)
 
-### Graph Theory (3)
+### Graph Theory (4)
 
+- [**Find Center of Star Graph**](https://leetcode.com/problems/find-center-of-star-graph/) — Easy · [find-center-of-star-graph.py](1916-find-center-of-star-graph/find-center-of-star-graph.py)
 - [**Process Restricted Friend Requests**](https://leetcode.com/problems/process-restricted-friend-requests/) — Hard · [process-restricted-friend-requests.py](2198-process-restricted-friend-requests/process-restricted-friend-requests.py)
 - [**Valid Arrangement of Pairs**](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Hard · [valid-arrangement-of-pairs.py](2201-valid-arrangement-of-pairs/valid-arrangement-of-pairs.py)
 - [**Maximum Profit from Valid Topological Order in DAG**](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) — Hard · [maximum-profit-from-valid-topological-order-in-dag.py](3826-maximum-profit-from-valid-topological-order-in-dag/maximum-profit-from-valid-topological-order-in-dag.py)

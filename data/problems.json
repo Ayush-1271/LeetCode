@@ -2150,5 +2150,15 @@
         "slug": "counting"
       }
     ]
+  },
+  "find-center-of-star-graph": {
+    "title": "Find Center of Star Graph",
+    "difficulty": "Easy",
+    "topics": [
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      }
+    ]
   }
 }
