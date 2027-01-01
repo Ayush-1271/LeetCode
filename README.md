@@ -6,9 +6,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 
 | Metric | Count |
 |---|---:|
-| Unique problems solved (solutions in this repository) | **114** |
-| Topics attempted | **52** |
-| Easy | 33 |
+| Unique problems solved (solutions in this repository) | **115** |
+| Topics attempted | **53** |
+| Easy | 34 |
 | Medium | 61 |
 | Hard | 20 |
 
@@ -106,8 +106,9 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 - [**Palindromic Path Queries in a Tree**](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) — Hard · [palindromic-path-queries-in-a-tree.py](4209-palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.py)
 - [**Minimum Operations to Sort With Locked Indices**](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) — Medium · [minimum-operations-to-sort-with-locked-indices.py](4325-minimum-operations-to-sort-with-locked-indices/minimum-operations-to-sort-with-locked-indices.py)
 
-### Binary Search (6)
+### Binary Search (7)
 
+- [**First Bad Version**](https://leetcode.com/problems/first-bad-version/) — Easy · [first-bad-version.py](278-first-bad-version/first-bad-version.py)
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
 - [**Find the Distance Value Between Two Arrays**](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) — Easy · [find-the-distance-value-between-two-arrays.py](1486-find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.py)
 - [**Find Two Non-overlapping Sub-arrays Each With Target Sum**](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) — Medium · [find-two-non-overlapping-sub-arrays-each-with-target-sum.py](1573-find-two-non-overlapping-sub-arrays-each-with-target-sum/find-two-non-overlapping-sub-arrays-each-with-target-sum.py)
@@ -316,6 +317,10 @@ My LeetCode problem-solving repository. Solutions are primarily written in Pytho
 ### Inclusion-Exclusion Principle (1)
 
 - [**Ugly Number III**](https://leetcode.com/problems/ugly-number-iii/) — Medium · [ugly-number-iii.py](1307-ugly-number-iii/ugly-number-iii.py)
+
+### Interactive (1)
+
+- [**First Bad Version**](https://leetcode.com/problems/first-bad-version/) — Easy · [first-bad-version.py](278-first-bad-version/first-bad-version.py)
 
 ### Least Common Multiple (1)
 

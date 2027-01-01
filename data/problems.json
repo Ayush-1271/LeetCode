@@ -2160,5 +2160,19 @@
         "slug": "graph"
       }
     ]
+  },
+  "first-bad-version": {
+    "title": "First Bad Version",
+    "difficulty": "Easy",
+    "topics": [
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Interactive",
+        "slug": "interactive"
+      }
+    ]
   }
 }
