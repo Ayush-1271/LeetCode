@@ -2174,5 +2174,19 @@
         "slug": "interactive"
       }
     ]
+  },
+  "second-largest-digit-in-a-string": {
+    "title": "Second Largest Digit in a String",
+    "difficulty": "Easy",
+    "topics": [
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
   }
 }
